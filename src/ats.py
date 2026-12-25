@@ -44,7 +44,7 @@ def ats_checks(resume_text: str) -> Dict[str, List[str]]:
         tips.append("Keep bullet points under ~120 characters for clean formatting.")
 
     # Unicode special characters that confuse ATS
-    curly_quotes = re.findall(r'[""'']', t)
+    curly_quotes = re.findall(r'[\u201c\u201d\u2018\u2019]', t)
     em_dashes = re.findall(r'[—–]', t)
     if curly_quotes:
         warnings.append(f"Found {len(curly_quotes)} curly/smart quote(s) (\u201c\u201d\u2018\u2019). Some ATS systems misread these.")

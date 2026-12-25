@@ -12,13 +12,20 @@ import streamlit as st
 
 from src.evidence import find_skill_evidence
 from src.ats import ats_checks
-from src.skills import extract_skills, extract_skills_dynamic, categorize_missing
+from src.skills import (
+    extract_skills,
+    extract_skills_dynamic,
+    categorize_missing,
+    split_present_missing,
+)
 from src.suggestions import generate_suggestions, generate_ai_suggestions
 from src.reporting import build_report
 from src.parsing import extract_text_from_pdf, read_text_input
 from src.chunking import split_into_sections, bulletize, chunk_job_description
 from src.embeddings import Embedder
 from src.scoring import compute_section_score, weighted_overall, match_jd_to_resume
+
+SECTION_LABELS = {"skills": "Skills", "experience": "Experience", "projects": "Projects"}
 
 st.set_page_config(page_title="Resume–JD Analyzer", layout="wide")
 
@@ -99,48 +106,53 @@ if analyze:
         sections = split_into_sections(resume_raw)
         jd_chunks = chunk_job_description(jd_raw)
 
-        # Flexible section lookup: try canonical keys produced by the fuzzy splitter
-        skills_text = sections.get("skills", "")
-        exp_text = sections.get("experience", "")
-        proj_text = sections.get("projects", "")
-
-        skills_chunks = bulletize(skills_text) if skills_text else []
-        exp_chunks = bulletize(exp_text) if exp_text else []
-        proj_chunks = bulletize(proj_text) if proj_text else []
-
-        # Fall back to full resume bullets for missing sections
         full_chunks = bulletize(sections.get("full", resume_raw))
 
-        if not skills_chunks:
-            skills_chunks = full_chunks
-        if not exp_chunks:
-            exp_chunks = full_chunks
-        if not proj_chunks:
-            proj_chunks = full_chunks
+        # Score only the sections the resume actually has. A missing section is
+        # left out of the overall score rather than scored with the whole resume.
+        # With no recognizable headers at all, the resume is scored as one block.
+        section_chunks = {}
+        for name in SECTION_LABELS:
+            text = sections.get(name, "")
+            chunks = bulletize(text) if text else []
+            if chunks:
+                section_chunks[name] = chunks
+        if not section_chunks:
+            section_chunks = {"resume": full_chunks}
 
         # ── Embeddings (model is cached via lru_cache) ────────────────────────
         with st.spinner("Loading embedding model and computing scores…"):
             embedder = Embedder(model_name)
             jd_emb = embedder.embed(jd_chunks)
-            skills_emb = embedder.embed(skills_chunks)
-            exp_emb = embedder.embed(exp_chunks)
-            proj_emb = embedder.embed(proj_chunks)
+            section_scores = {
+                name: compute_section_score(jd_emb, embedder.embed(chunks))
+                for name, chunks in section_chunks.items()
+            }
 
         # ── Scores ────────────────────────────────────────────────────────────
-        section_scores = {
-            "skills": compute_section_score(jd_emb, skills_emb),
-            "experience": compute_section_score(jd_emb, exp_emb),
-            "projects": compute_section_score(jd_emb, proj_emb),
-        }
         overall = weighted_overall(section_scores, weights=custom_weights)
         overall_100 = round(overall * 100, 1)
 
         st.markdown("## Results")
         top = st.columns(4)
         top[0].metric("Overall Match", f"{overall_100}/100")
-        top[1].metric("Skills Score", f"{section_scores['skills']*100:.1f}/100")
-        top[2].metric("Experience Score", f"{section_scores['experience']*100:.1f}/100")
-        top[3].metric("Projects Score", f"{section_scores['projects']*100:.1f}/100")
+        for col, (key, label) in zip(top[1:], SECTION_LABELS.items()):
+            if key in section_scores:
+                col.metric(f"{label} Score", f"{section_scores[key]*100:.1f}/100")
+            else:
+                col.metric(f"{label} Score", "Not found")
+
+        missing_sections = [label for key, label in SECTION_LABELS.items() if key not in section_scores]
+        if "resume" in section_scores:
+            st.info(
+                "No Skills, Experience or Projects headers were found, so the whole resume "
+                "was scored as one block. Add standard section headers to get a breakdown."
+            )
+        elif missing_sections:
+            st.caption(
+                f"No {' or '.join(missing_sections)} section found, so "
+                f"{'it is' if len(missing_sections) == 1 else 'they are'} left out of the overall score."
+            )
 
         # ── Weakest JD requirements ───────────────────────────────────────────
         resume_emb_for_match = embedder.embed(full_chunks)
@@ -160,7 +172,19 @@ if analyze:
             st.markdown("### Suggested bullet rewrites (AI-powered via Claude)")
             with st.spinner("Generating AI bullet rewrites…"):
                 suggestions = generate_ai_suggestions(jd_to_best, api_key=anthropic_key.strip(), n=6)
-            st.caption("Rewrites generated by Claude — fill in metric placeholders with real numbers.")
+            n_template = sum(1 for s in suggestions if s.get("source") != "ai")
+            if suggestions and n_template == len(suggestions):
+                st.warning(
+                    "Claude couldn't produce rewrites (check your API key), "
+                    "so these are template-based."
+                )
+            elif n_template:
+                st.caption(
+                    f"{n_template} of {len(suggestions)} rewrites fell back to templates. "
+                    "Fill in [bracketed] placeholders with real numbers."
+                )
+            else:
+                st.caption("Rewrites generated by Claude. Fill in [bracketed] placeholders with real numbers.")
         else:
             st.markdown("### Suggested bullet rewrites (template-based)")
             suggestions = generate_suggestions(jd_to_best, n=6)
@@ -187,7 +211,7 @@ if analyze:
 
         # Also surface dynamic skills extracted from the JD
         dynamic_jd_skills = extract_skills_dynamic(jd_raw)
-        dynamic_missing = dynamic_jd_skills - set(resume_raw.split())  # rough check
+        dynamic_present, dynamic_missing = split_present_missing(dynamic_jd_skills, resume_raw)
 
         missing = jd_skills - resume_skills
         grouped = categorize_missing(missing)
@@ -224,7 +248,11 @@ if analyze:
                 "tools or frameworks not in the standard skill list."
             )
             if dynamic_jd_skills:
-                st.write(sorted(dynamic_jd_skills))
+                d1, d2 = st.columns(2)
+                d1.write("**Missing from your resume**")
+                d1.write(dynamic_missing if dynamic_missing else ["None ✅"])
+                d2.write("**Already in your resume**")
+                d2.write(dynamic_present if dynamic_present else ["None"])
             else:
                 st.info("No additional dynamic skills detected.")
 
@@ -269,7 +297,8 @@ if analyze:
             metadata={
                 "embedding_model": model_name,
                 "section_weights": custom_weights,
-                "ai_suggestions_used": bool(anthropic_key.strip()),
+                "sections_scored": list(section_scores),
+                "ai_suggestions_used": any(s.get("source") == "ai" for s in suggestions),
             },
         )
         report_json = json.dumps(report, indent=2)

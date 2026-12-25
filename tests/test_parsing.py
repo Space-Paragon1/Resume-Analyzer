@@ -1,7 +1,5 @@
 # tests/test_parsing.py
 from __future__ import annotations
-import types
-import pytest
 
 from src.parsing import clean_text, read_text_input, extract_text_from_pdf
 

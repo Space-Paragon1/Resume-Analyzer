@@ -1,14 +1,22 @@
 # src/embeddings.py
 from __future__ import annotations
 from functools import lru_cache
-from sentence_transformers import SentenceTransformer
+try:
+    from sentence_transformers import SentenceTransformer
+except ImportError:  # lightweight install (requirements-light.txt) has no torch
+    SentenceTransformer = None
 import numpy as np
 
 DEFAULT_MODEL_NAME = "all-MiniLM-L6-v2"
 
 @lru_cache(maxsize=4)
-def _load_model(model_name: str) -> SentenceTransformer:
+def _load_model(model_name: str) -> "SentenceTransformer":
     """Load and cache a SentenceTransformer model. Re-uses the same instance across calls."""
+    if SentenceTransformer is None:
+        raise ImportError(
+            "sentence-transformers is not installed. Install the full requirements "
+            "(pip install -r requirements.txt) to compute embeddings."
+        )
     return SentenceTransformer(model_name)
 
 class Embedder:

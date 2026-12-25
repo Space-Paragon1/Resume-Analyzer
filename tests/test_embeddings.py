@@ -1,7 +1,6 @@
 # tests/test_embeddings.py
 from __future__ import annotations
 import numpy as np
-import pytest
 
 def test_embedder_empty_texts_returns_0x384_float32(monkeypatch):
     # Import inside test so monkeypatch can affect module behavior safely
