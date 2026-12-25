@@ -23,3 +23,11 @@ def test_match_jd_to_resume_returns_sorted_low_to_high():
     assert len(out) == 2
     # Should be sorted by score ascending
     assert out[0][2] <= out[1][2]
+
+def test_weighted_overall_ignores_missing_sections():
+    overall = weighted_overall({"skills": 0.8, "experience": 0.4}, {"skills": 0.5, "experience": 0.5, "projects": 0.0})
+    assert abs(overall - 0.6) < 1e-9
+
+def test_weighted_overall_all_zero_weights_falls_back_to_mean():
+    overall = weighted_overall({"skills": 0.2, "experience": 0.6}, {"skills": 0.0, "experience": 0.0, "projects": 0.0})
+    assert abs(overall - 0.4) < 1e-9

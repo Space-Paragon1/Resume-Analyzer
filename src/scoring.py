@@ -37,6 +37,9 @@ def weighted_overall(
         return float(np.mean(list(section_scores.values()))) if section_scores else 0.0
 
     wsum = sum(present.values())
+    if wsum <= 0:
+        # Every present section has zero weight: fall back to a plain average.
+        return float(np.mean([section_scores[k] for k in present]))
     return sum(section_scores[k] * (present[k] / wsum) for k in present)
 
 def compute_section_score(jd_emb: np.ndarray, resume_emb: np.ndarray) -> float:

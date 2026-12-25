@@ -39,3 +39,7 @@ pytest_cache/
 # data/
 # *.json
 .venv311/
+
+# Test coverage data
+.coverage
+htmlcov/
