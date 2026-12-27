@@ -29,6 +29,7 @@ These problems quietly hurt trust today.
 The score is the product. If it feels random, nobody comes back.
 
 - [ ] **Build an evaluation set.** Collect 200+ labeled resume/JD pairs across several fields. Check accuracy in CI on every change, so you can show the score is reliable.
+  - First set generated with Claude Haiku 5.5 to keep costs low. Later, regenerate it with Claude Opus 5.6 (`--model claude-opus-5-6`, about $6–12) for more realistic text, and check the scores still hold.
 - [ ] **Classify JD lines before scoring them.** Separate required, preferred, responsibilities, and boilerplate (About us, benefits, EEO text). Today boilerplate pulls the score down and shows up in "weakest requirements".
 - [ ] **Calibrate the score.** Raw MiniLM cosine scores bunch up between about 0.3 and 0.6, so a 52/100 means nothing to a user. Map scores onto a curve fitted to the evaluation set and show bands: Strong / Fair / Weak match.
 - [ ] **Use better models.**

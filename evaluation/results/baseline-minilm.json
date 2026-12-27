@@ -1,0 +1,2146 @@
+{
+  "summary": {
+    "n_pairs": 210,
+    "n_jobs": 70,
+    "pairwise_accuracy": 0.780952380952381,
+    "auc_strong_vs_weak": 0.8948979591836734,
+    "auc_strong_vs_partial": 0.9269387755102041,
+    "auc_partial_vs_weak": 0.38346938775510203,
+    "spearman": 0.5186470582598481,
+    "tier_mean_score": {
+      "strong": 0.3576240933367184,
+      "partial": 0.2755831068612281,
+      "weak": 0.2916091579411711
+    },
+    "pairwise_accuracy_by_field": {
+      "admin": 0.6666666666666666,
+      "data": 0.75,
+      "design": 0.8333333333333334,
+      "education": 0.8333333333333334,
+      "engineering": 0.75,
+      "finance": 0.8333333333333334,
+      "healthcare": 0.7222222222222222,
+      "hospitality": 0.7777777777777778,
+      "insurance": 1.0,
+      "it": 0.8333333333333334,
+      "legal": 0.8888888888888888,
+      "marketing": 0.8333333333333334,
+      "nonprofit": 1.0,
+      "operations": 0.5833333333333334,
+      "people": 0.8888888888888888,
+      "product": 0.6666666666666666,
+      "public service": 0.8333333333333334,
+      "real estate": 0.6666666666666666,
+      "retail": 0.3333333333333333,
+      "sales": 0.8888888888888888,
+      "science": 0.6666666666666666,
+      "security": 0.6666666666666666,
+      "software": 0.7777777777777778,
+      "trades": 0.8333333333333334
+    },
+    "embedding_model": "all-MiniLM-L6-v2",
+    "jd_classify": false,
+    "seconds": 15.1
+  },
+  "rows": [
+    {
+      "job_id": "jd-000",
+      "field": "software",
+      "tier": "strong",
+      "score": 0.3373316377401352,
+      "section_scores": {
+        "skills": 0.31586652994155884,
+        "experience": 0.35879674553871155
+      }
+    },
+    {
+      "job_id": "jd-000",
+      "field": "software",
+      "tier": "partial",
+      "score": 0.27864607572555544,
+      "section_scores": {
+        "skills": 0.2822687029838562,
+        "experience": 0.3226282000541687,
+        "projects": 0.1834365725517273
+      }
+    },
+    {
+      "job_id": "jd-000",
+      "field": "software",
+      "tier": "weak",
+      "score": 0.23462603986263275,
+      "section_scores": {
+        "skills": 0.21823358535766602,
+        "experience": 0.2510184943675995
+      }
+    },
+    {
+      "job_id": "jd-001",
+      "field": "software",
+      "tier": "strong",
+      "score": 0.27793703228235245,
+      "section_scores": {
+        "skills": 0.22141610085964203,
+        "experience": 0.33445796370506287
+      }
+    },
+    {
+      "job_id": "jd-001",
+      "field": "software",
+      "tier": "partial",
+      "score": 0.21257690091927844,
+      "section_scores": {
+        "skills": 0.20966564118862152,
+        "projects": 0.21839942038059235
+      }
+    },
+    {
+      "job_id": "jd-001",
+      "field": "software",
+      "tier": "weak",
+      "score": 0.30821818113327026,
+      "section_scores": {
+        "resume": 0.30821818113327026
+      }
+    },
+    {
+      "job_id": "jd-002",
+      "field": "software",
+      "tier": "strong",
+      "score": 0.3422209173440933,
+      "section_scores": {
+        "skills": 0.2908216714859009,
+        "experience": 0.39362016320228577
+      }
+    },
+    {
+      "job_id": "jd-002",
+      "field": "software",
+      "tier": "partial",
+      "score": 0.21299485862255096,
+      "section_scores": {
+        "skills": 0.1856468915939331,
+        "experience": 0.252625972032547,
+        "projects": 0.18842856585979462
+      }
+    },
+    {
+      "job_id": "jd-002",
+      "field": "software",
+      "tier": "weak",
+      "score": 0.2232905551791191,
+      "section_scores": {
+        "skills": 0.22495053708553314,
+        "experience": 0.22163057327270508
+      }
+    },
+    {
+      "job_id": "jd-003",
+      "field": "software",
+      "tier": "strong",
+      "score": 0.3408936560153961,
+      "section_scores": {
+        "skills": 0.2733480632305145,
+        "experience": 0.4084392488002777
+      }
+    },
+    {
+      "job_id": "jd-003",
+      "field": "software",
+      "tier": "partial",
+      "score": 0.2104393939177195,
+      "section_scores": {
+        "skills": 0.20533612370491028,
+        "projects": 0.220645934343338
+      }
+    },
+    {
+      "job_id": "jd-003",
+      "field": "software",
+      "tier": "weak",
+      "score": 0.3218029737472534,
+      "section_scores": {
+        "resume": 0.3218029737472534
+      }
+    },
+    {
+      "job_id": "jd-004",
+      "field": "software",
+      "tier": "strong",
+      "score": 0.3757670670747757,
+      "section_scores": {
+        "skills": 0.3838530480861664,
+        "experience": 0.367681086063385
+      }
+    },
+    {
+      "job_id": "jd-004",
+      "field": "software",
+      "tier": "partial",
+      "score": 0.2887063294649124,
+      "section_scores": {
+        "skills": 0.2846066653728485,
+        "experience": 0.3129463493824005,
+        "projects": 0.24842561781406403
+      }
+    },
+    {
+      "job_id": "jd-004",
+      "field": "software",
+      "tier": "weak",
+      "score": 0.2570272460579872,
+      "section_scores": {
+        "skills": 0.2903599441051483,
+        "experience": 0.2236945480108261
+      }
+    },
+    {
+      "job_id": "jd-005",
+      "field": "data",
+      "tier": "strong",
+      "score": 0.2949572876095772,
+      "section_scores": {
+        "skills": 0.22385068237781525,
+        "experience": 0.3660638928413391
+      }
+    },
+    {
+      "job_id": "jd-005",
+      "field": "data",
+      "tier": "partial",
+      "score": 0.22057049473126727,
+      "section_scores": {
+        "skills": 0.21042458713054657,
+        "projects": 0.24086230993270874
+      }
+    },
+    {
+      "job_id": "jd-005",
+      "field": "data",
+      "tier": "weak",
+      "score": 0.2750243544578552,
+      "section_scores": {
+        "resume": 0.2750243544578552
+      }
+    },
+    {
+      "job_id": "jd-006",
+      "field": "data",
+      "tier": "strong",
+      "score": 0.3455262631177902,
+      "section_scores": {
+        "skills": 0.3003673553466797,
+        "experience": 0.39068517088890076
+      }
+    },
+    {
+      "job_id": "jd-006",
+      "field": "data",
+      "tier": "partial",
+      "score": 0.2707940995693207,
+      "section_scores": {
+        "skills": 0.22726057469844818,
+        "experience": 0.3210880756378174,
+        "projects": 0.25727319717407227
+      }
+    },
+    {
+      "job_id": "jd-006",
+      "field": "data",
+      "tier": "weak",
+      "score": 0.2619999945163727,
+      "section_scores": {
+        "skills": 0.2522786557674408,
+        "experience": 0.27172133326530457
+      }
+    },
+    {
+      "job_id": "jd-007",
+      "field": "data",
+      "tier": "strong",
+      "score": 0.3328441381454468,
+      "section_scores": {
+        "skills": 0.26210036873817444,
+        "experience": 0.4035879075527191
+      }
+    },
+    {
+      "job_id": "jd-007",
+      "field": "data",
+      "tier": "partial",
+      "score": 0.2659399310747782,
+      "section_scores": {
+        "skills": 0.27914097905158997,
+        "projects": 0.23953783512115479
+      }
+    },
+    {
+      "job_id": "jd-007",
+      "field": "data",
+      "tier": "weak",
+      "score": 0.33193886280059814,
+      "section_scores": {
+        "resume": 0.33193886280059814
+      }
+    },
+    {
+      "job_id": "jd-008",
+      "field": "data",
+      "tier": "strong",
+      "score": 0.2944832444190979,
+      "section_scores": {
+        "skills": 0.26999226212501526,
+        "experience": 0.31897422671318054
+      }
+    },
+    {
+      "job_id": "jd-008",
+      "field": "data",
+      "tier": "partial",
+      "score": 0.21558143198490146,
+      "section_scores": {
+        "skills": 0.20502479374408722,
+        "experience": 0.24213972687721252,
+        "projects": 0.18357811868190765
+      }
+    },
+    {
+      "job_id": "jd-008",
+      "field": "data",
+      "tier": "weak",
+      "score": 0.21657928824424744,
+      "section_scores": {
+        "skills": 0.17847010493278503,
+        "experience": 0.25468847155570984
+      }
+    },
+    {
+      "job_id": "jd-009",
+      "field": "security",
+      "tier": "strong",
+      "score": 0.36458681523799896,
+      "section_scores": {
+        "skills": 0.3361040949821472,
+        "experience": 0.3930695354938507
+      }
+    },
+    {
+      "job_id": "jd-009",
+      "field": "security",
+      "tier": "partial",
+      "score": 0.2812864085038503,
+      "section_scores": {
+        "skills": 0.27615562081336975,
+        "projects": 0.2915479838848114
+      }
+    },
+    {
+      "job_id": "jd-009",
+      "field": "security",
+      "tier": "weak",
+      "score": 0.3189367353916168,
+      "section_scores": {
+        "resume": 0.3189367353916168
+      }
+    },
+    {
+      "job_id": "jd-010",
+      "field": "security",
+      "tier": "strong",
+      "score": 0.34617607295513153,
+      "section_scores": {
+        "skills": 0.3332718014717102,
+        "experience": 0.35908034443855286
+      }
+    },
+    {
+      "job_id": "jd-010",
+      "field": "security",
+      "tier": "partial",
+      "score": 0.2421983063220978,
+      "section_scores": {
+        "skills": 0.22717072069644928,
+        "experience": 0.27520856261253357,
+        "projects": 0.2062329649925232
+      }
+    },
+    {
+      "job_id": "jd-010",
+      "field": "security",
+      "tier": "weak",
+      "score": 0.30385100841522217,
+      "section_scores": {
+        "skills": 0.3257870376110077,
+        "experience": 0.28191497921943665
+      }
+    },
+    {
+      "job_id": "jd-011",
+      "field": "it",
+      "tier": "strong",
+      "score": 0.31765298545360565,
+      "section_scores": {
+        "skills": 0.2562847137451172,
+        "experience": 0.3790212571620941
+      }
+    },
+    {
+      "job_id": "jd-011",
+      "field": "it",
+      "tier": "partial",
+      "score": 0.23645244538784024,
+      "section_scores": {
+        "skills": 0.24468392133712769,
+        "projects": 0.21998949348926544
+      }
+    },
+    {
+      "job_id": "jd-011",
+      "field": "it",
+      "tier": "weak",
+      "score": 0.24576811492443085,
+      "section_scores": {
+        "resume": 0.24576811492443085
+      }
+    },
+    {
+      "job_id": "jd-012",
+      "field": "it",
+      "tier": "strong",
+      "score": 0.36302393674850464,
+      "section_scores": {
+        "skills": 0.3586542308330536,
+        "experience": 0.3673936426639557
+      }
+    },
+    {
+      "job_id": "jd-012",
+      "field": "it",
+      "tier": "partial",
+      "score": 0.27654738426208497,
+      "section_scores": {
+        "skills": 0.27960917353630066,
+        "experience": 0.31494420766830444,
+        "projects": 0.1936301589012146
+      }
+    },
+    {
+      "job_id": "jd-012",
+      "field": "it",
+      "tier": "weak",
+      "score": 0.2469411864876747,
+      "section_scores": {
+        "skills": 0.23856903612613678,
+        "experience": 0.25531333684921265
+      }
+    },
+    {
+      "job_id": "jd-013",
+      "field": "product",
+      "tier": "strong",
+      "score": 0.3227924406528473,
+      "section_scores": {
+        "skills": 0.27650123834609985,
+        "experience": 0.3690836429595947
+      }
+    },
+    {
+      "job_id": "jd-013",
+      "field": "product",
+      "tier": "partial",
+      "score": 0.2233971506357193,
+      "section_scores": {
+        "skills": 0.22816778719425201,
+        "projects": 0.21385587751865387
+      }
+    },
+    {
+      "job_id": "jd-013",
+      "field": "product",
+      "tier": "weak",
+      "score": 0.3190830945968628,
+      "section_scores": {
+        "resume": 0.3190830945968628
+      }
+    },
+    {
+      "job_id": "jd-014",
+      "field": "design",
+      "tier": "strong",
+      "score": 0.3896223455667496,
+      "section_scores": {
+        "skills": 0.38614311814308167,
+        "experience": 0.3931015729904175
+      }
+    },
+    {
+      "job_id": "jd-014",
+      "field": "design",
+      "tier": "partial",
+      "score": 0.2509180694818497,
+      "section_scores": {
+        "skills": 0.2173382192850113,
+        "experience": 0.3084208071231842,
+        "projects": 0.20307229459285736
+      }
+    },
+    {
+      "job_id": "jd-014",
+      "field": "design",
+      "tier": "weak",
+      "score": 0.2413831725716591,
+      "section_scores": {
+        "skills": 0.21127484738826752,
+        "experience": 0.27149149775505066
+      }
+    },
+    {
+      "job_id": "jd-015",
+      "field": "design",
+      "tier": "strong",
+      "score": 0.3447241336107254,
+      "section_scores": {
+        "skills": 0.2555857002735138,
+        "experience": 0.433862566947937
+      }
+    },
+    {
+      "job_id": "jd-015",
+      "field": "design",
+      "tier": "partial",
+      "score": 0.27303049961725867,
+      "section_scores": {
+        "skills": 0.2486511915922165,
+        "projects": 0.32178911566734314
+      }
+    },
+    {
+      "job_id": "jd-015",
+      "field": "design",
+      "tier": "weak",
+      "score": 0.3143607974052429,
+      "section_scores": {
+        "resume": 0.3143607974052429
+      }
+    },
+    {
+      "job_id": "jd-016",
+      "field": "software",
+      "tier": "strong",
+      "score": 0.3345470577478409,
+      "section_scores": {
+        "skills": 0.3080863952636719,
+        "experience": 0.3610077202320099
+      }
+    },
+    {
+      "job_id": "jd-016",
+      "field": "software",
+      "tier": "partial",
+      "score": 0.26344989240169525,
+      "section_scores": {
+        "skills": 0.2579289674758911,
+        "experience": 0.3021795451641083,
+        "projects": 0.19703243672847748
+      }
+    },
+    {
+      "job_id": "jd-016",
+      "field": "software",
+      "tier": "weak",
+      "score": 0.19898966699838638,
+      "section_scores": {
+        "skills": 0.18537938594818115,
+        "experience": 0.2125999480485916
+      }
+    },
+    {
+      "job_id": "jd-017",
+      "field": "engineering",
+      "tier": "strong",
+      "score": 0.32619860768318176,
+      "section_scores": {
+        "skills": 0.2815564274787903,
+        "experience": 0.37084078788757324
+      }
+    },
+    {
+      "job_id": "jd-017",
+      "field": "engineering",
+      "tier": "partial",
+      "score": 0.20512298742930093,
+      "section_scores": {
+        "skills": 0.21429166197776794,
+        "projects": 0.18678563833236694
+      }
+    },
+    {
+      "job_id": "jd-017",
+      "field": "engineering",
+      "tier": "weak",
+      "score": 0.23612885177135468,
+      "section_scores": {
+        "resume": 0.23612885177135468
+      }
+    },
+    {
+      "job_id": "jd-018",
+      "field": "engineering",
+      "tier": "strong",
+      "score": 0.3154177963733673,
+      "section_scores": {
+        "skills": 0.3131381869316101,
+        "experience": 0.3176974058151245
+      }
+    },
+    {
+      "job_id": "jd-018",
+      "field": "engineering",
+      "tier": "partial",
+      "score": 0.27603324353694914,
+      "section_scores": {
+        "skills": 0.26296597719192505,
+        "experience": 0.33171653747558594,
+        "projects": 0.19080118834972382
+      }
+    },
+    {
+      "job_id": "jd-018",
+      "field": "engineering",
+      "tier": "weak",
+      "score": 0.28881557285785675,
+      "section_scores": {
+        "skills": 0.2573695778846741,
+        "experience": 0.32026156783103943
+      }
+    },
+    {
+      "job_id": "jd-019",
+      "field": "engineering",
+      "tier": "strong",
+      "score": 0.3288561552762985,
+      "section_scores": {
+        "skills": 0.25602465867996216,
+        "experience": 0.4016876518726349
+      }
+    },
+    {
+      "job_id": "jd-019",
+      "field": "engineering",
+      "tier": "partial",
+      "score": 0.25273004174232483,
+      "section_scores": {
+        "skills": 0.24782028794288635,
+        "projects": 0.2625495493412018
+      }
+    },
+    {
+      "job_id": "jd-019",
+      "field": "engineering",
+      "tier": "weak",
+      "score": 0.3127593398094177,
+      "section_scores": {
+        "resume": 0.3127593398094177
+      }
+    },
+    {
+      "job_id": "jd-020",
+      "field": "engineering",
+      "tier": "strong",
+      "score": 0.39940565824508667,
+      "section_scores": {
+        "skills": 0.4124555289745331,
+        "experience": 0.38635578751564026
+      }
+    },
+    {
+      "job_id": "jd-020",
+      "field": "engineering",
+      "tier": "partial",
+      "score": 0.26595996618270873,
+      "section_scores": {
+        "skills": 0.2515658736228943,
+        "experience": 0.3027324080467224,
+        "projects": 0.2212032675743103
+      }
+    },
+    {
+      "job_id": "jd-020",
+      "field": "engineering",
+      "tier": "weak",
+      "score": 0.2623748630285263,
+      "section_scores": {
+        "skills": 0.2509235441684723,
+        "experience": 0.2738261818885803
+      }
+    },
+    {
+      "job_id": "jd-021",
+      "field": "healthcare",
+      "tier": "strong",
+      "score": 0.35240983963012695,
+      "section_scores": {
+        "skills": 0.3108771741390228,
+        "experience": 0.3939425051212311
+      }
+    },
+    {
+      "job_id": "jd-021",
+      "field": "healthcare",
+      "tier": "partial",
+      "score": 0.3090764979521433,
+      "section_scores": {
+        "skills": 0.3196474313735962,
+        "projects": 0.28793463110923767
+      }
+    },
+    {
+      "job_id": "jd-021",
+      "field": "healthcare",
+      "tier": "weak",
+      "score": 0.36206161975860596,
+      "section_scores": {
+        "resume": 0.36206161975860596
+      }
+    },
+    {
+      "job_id": "jd-022",
+      "field": "healthcare",
+      "tier": "strong",
+      "score": 0.4110846072435379,
+      "section_scores": {
+        "skills": 0.39540529251098633,
+        "experience": 0.4267639219760895
+      }
+    },
+    {
+      "job_id": "jd-022",
+      "field": "healthcare",
+      "tier": "partial",
+      "score": 0.34309086203575134,
+      "section_scores": {
+        "experience": 0.3783058226108551,
+        "projects": 0.2726609408855438
+      }
+    },
+    {
+      "job_id": "jd-022",
+      "field": "healthcare",
+      "tier": "weak",
+      "score": 0.31210957467556,
+      "section_scores": {
+        "skills": 0.33039674162864685,
+        "experience": 0.29382240772247314
+      }
+    },
+    {
+      "job_id": "jd-023",
+      "field": "healthcare",
+      "tier": "strong",
+      "score": 0.3522684574127197,
+      "section_scores": {
+        "skills": 0.3007863759994507,
+        "experience": 0.40375053882598877
+      }
+    },
+    {
+      "job_id": "jd-023",
+      "field": "healthcare",
+      "tier": "partial",
+      "score": 0.2966507573922475,
+      "section_scores": {
+        "skills": 0.28634515404701233,
+        "projects": 0.3172619640827179
+      }
+    },
+    {
+      "job_id": "jd-023",
+      "field": "healthcare",
+      "tier": "weak",
+      "score": 0.29862165451049805,
+      "section_scores": {
+        "resume": 0.29862165451049805
+      }
+    },
+    {
+      "job_id": "jd-024",
+      "field": "healthcare",
+      "tier": "strong",
+      "score": 0.3964519202709198,
+      "section_scores": {
+        "skills": 0.3976740837097168,
+        "experience": 0.3952297568321228
+      }
+    },
+    {
+      "job_id": "jd-024",
+      "field": "healthcare",
+      "tier": "partial",
+      "score": 0.3579374372959137,
+      "section_scores": {
+        "skills": 0.3516261577606201,
+        "experience": 0.39297547936439514,
+        "projects": 0.30048391222953796
+      }
+    },
+    {
+      "job_id": "jd-024",
+      "field": "healthcare",
+      "tier": "weak",
+      "score": 0.35265758633613586,
+      "section_scores": {
+        "skills": 0.30110958218574524,
+        "experience": 0.4042055904865265
+      }
+    },
+    {
+      "job_id": "jd-025",
+      "field": "healthcare",
+      "tier": "strong",
+      "score": 0.38307735323905945,
+      "section_scores": {
+        "skills": 0.34630316495895386,
+        "experience": 0.41985154151916504
+      }
+    },
+    {
+      "job_id": "jd-025",
+      "field": "healthcare",
+      "tier": "partial",
+      "score": 0.3110041519006093,
+      "section_scores": {
+        "skills": 0.3488748073577881,
+        "projects": 0.23526284098625183
+      }
+    },
+    {
+      "job_id": "jd-025",
+      "field": "healthcare",
+      "tier": "weak",
+      "score": 0.3526286482810974,
+      "section_scores": {
+        "resume": 0.3526286482810974
+      }
+    },
+    {
+      "job_id": "jd-026",
+      "field": "healthcare",
+      "tier": "strong",
+      "score": 0.3391696661710739,
+      "section_scores": {
+        "skills": 0.33235645294189453,
+        "experience": 0.3459828794002533
+      }
+    },
+    {
+      "job_id": "jd-026",
+      "field": "healthcare",
+      "tier": "partial",
+      "score": 0.25594086945056915,
+      "section_scores": {
+        "skills": 0.2246808558702469,
+        "experience": 0.317229300737381,
+        "projects": 0.19588403403759003
+      }
+    },
+    {
+      "job_id": "jd-026",
+      "field": "healthcare",
+      "tier": "weak",
+      "score": 0.27766193449497223,
+      "section_scores": {
+        "skills": 0.2741064131259918,
+        "experience": 0.28121745586395264
+      }
+    },
+    {
+      "job_id": "jd-027",
+      "field": "finance",
+      "tier": "strong",
+      "score": 0.31022152304649353,
+      "section_scores": {
+        "skills": 0.2521418035030365,
+        "experience": 0.36830124258995056
+      }
+    },
+    {
+      "job_id": "jd-027",
+      "field": "finance",
+      "tier": "partial",
+      "score": 0.24441199501355487,
+      "section_scores": {
+        "skills": 0.22780351340770721,
+        "projects": 0.27762895822525024
+      }
+    },
+    {
+      "job_id": "jd-027",
+      "field": "finance",
+      "tier": "weak",
+      "score": 0.29587292671203613,
+      "section_scores": {
+        "resume": 0.29587292671203613
+      }
+    },
+    {
+      "job_id": "jd-028",
+      "field": "finance",
+      "tier": "strong",
+      "score": 0.3627677410840988,
+      "section_scores": {
+        "skills": 0.3362756371498108,
+        "experience": 0.38925984501838684
+      }
+    },
+    {
+      "job_id": "jd-028",
+      "field": "finance",
+      "tier": "partial",
+      "score": 0.309307199716568,
+      "section_scores": {
+        "skills": 0.29423218965530396,
+        "experience": 0.32784906029701233,
+        "projects": 0.3023734986782074
+      }
+    },
+    {
+      "job_id": "jd-028",
+      "field": "finance",
+      "tier": "weak",
+      "score": 0.2957848757505417,
+      "section_scores": {
+        "skills": 0.29425719380378723,
+        "experience": 0.29731255769729614
+      }
+    },
+    {
+      "job_id": "jd-029",
+      "field": "finance",
+      "tier": "strong",
+      "score": 0.37636318802833557,
+      "section_scores": {
+        "skills": 0.33748555183410645,
+        "experience": 0.4152408242225647
+      }
+    },
+    {
+      "job_id": "jd-029",
+      "field": "finance",
+      "tier": "partial",
+      "score": 0.25661663711071014,
+      "section_scores": {
+        "skills": 0.26307499408721924,
+        "projects": 0.24369992315769196
+      }
+    },
+    {
+      "job_id": "jd-029",
+      "field": "finance",
+      "tier": "weak",
+      "score": 0.3450523018836975,
+      "section_scores": {
+        "resume": 0.3450523018836975
+      }
+    },
+    {
+      "job_id": "jd-030",
+      "field": "finance",
+      "tier": "strong",
+      "score": 0.3930414021015167,
+      "section_scores": {
+        "skills": 0.38994544744491577,
+        "experience": 0.3961373567581177
+      }
+    },
+    {
+      "job_id": "jd-030",
+      "field": "finance",
+      "tier": "partial",
+      "score": 0.3270908147096634,
+      "section_scores": {
+        "skills": 0.32669392228126526,
+        "experience": 0.3797522485256195,
+        "projects": 0.22256173193454742
+      }
+    },
+    {
+      "job_id": "jd-030",
+      "field": "finance",
+      "tier": "weak",
+      "score": 0.26365549862384796,
+      "section_scores": {
+        "skills": 0.23147588968276978,
+        "experience": 0.29583510756492615
+      }
+    },
+    {
+      "job_id": "jd-031",
+      "field": "finance",
+      "tier": "strong",
+      "score": 0.3355131447315216,
+      "section_scores": {
+        "skills": 0.2859756350517273,
+        "experience": 0.3850506544113159
+      }
+    },
+    {
+      "job_id": "jd-031",
+      "field": "finance",
+      "tier": "partial",
+      "score": 0.2591780722141266,
+      "section_scores": {
+        "skills": 0.24446004629135132,
+        "projects": 0.2886141240596771
+      }
+    },
+    {
+      "job_id": "jd-031",
+      "field": "finance",
+      "tier": "weak",
+      "score": 0.3183611333370209,
+      "section_scores": {
+        "resume": 0.3183611333370209
+      }
+    },
+    {
+      "job_id": "jd-032",
+      "field": "finance",
+      "tier": "strong",
+      "score": 0.3384326994419098,
+      "section_scores": {
+        "skills": 0.30936411023139954,
+        "experience": 0.36750128865242004
+      }
+    },
+    {
+      "job_id": "jd-032",
+      "field": "finance",
+      "tier": "partial",
+      "score": 0.2830979585647583,
+      "section_scores": {
+        "skills": 0.2663031220436096,
+        "experience": 0.3040951192378998,
+        "projects": 0.2746933102607727
+      }
+    },
+    {
+      "job_id": "jd-032",
+      "field": "finance",
+      "tier": "weak",
+      "score": 0.28248055279254913,
+      "section_scores": {
+        "skills": 0.2633835971355438,
+        "experience": 0.30157750844955444
+      }
+    },
+    {
+      "job_id": "jd-033",
+      "field": "marketing",
+      "tier": "strong",
+      "score": 0.34579678624868393,
+      "section_scores": {
+        "skills": 0.2493976503610611,
+        "experience": 0.44219592213630676
+      }
+    },
+    {
+      "job_id": "jd-033",
+      "field": "marketing",
+      "tier": "partial",
+      "score": 0.2707373996575673,
+      "section_scores": {
+        "skills": 0.2808060348033905,
+        "projects": 0.250600129365921
+      }
+    },
+    {
+      "job_id": "jd-033",
+      "field": "marketing",
+      "tier": "weak",
+      "score": 0.28374263644218445,
+      "section_scores": {
+        "resume": 0.28374263644218445
+      }
+    },
+    {
+      "job_id": "jd-034",
+      "field": "marketing",
+      "tier": "strong",
+      "score": 0.3497249633073807,
+      "section_scores": {
+        "skills": 0.32944580912590027,
+        "experience": 0.3700041174888611
+      }
+    },
+    {
+      "job_id": "jd-034",
+      "field": "marketing",
+      "tier": "partial",
+      "score": 0.2987094849348068,
+      "section_scores": {
+        "skills": 0.29332634806632996,
+        "experience": 0.34075236320495605,
+        "projects": 0.2253900021314621
+      }
+    },
+    {
+      "job_id": "jd-034",
+      "field": "marketing",
+      "tier": "weak",
+      "score": 0.23491599410772324,
+      "section_scores": {
+        "skills": 0.19673247635364532,
+        "experience": 0.27309951186180115
+      }
+    },
+    {
+      "job_id": "jd-035",
+      "field": "marketing",
+      "tier": "strong",
+      "score": 0.28982412070035934,
+      "section_scores": {
+        "skills": 0.24250106513500214,
+        "experience": 0.33714717626571655
+      }
+    },
+    {
+      "job_id": "jd-035",
+      "field": "marketing",
+      "tier": "partial",
+      "score": 0.20456871887048084,
+      "section_scores": {
+        "skills": 0.19827905297279358,
+        "projects": 0.2171480506658554
+      }
+    },
+    {
+      "job_id": "jd-035",
+      "field": "marketing",
+      "tier": "weak",
+      "score": 0.2830910384654999,
+      "section_scores": {
+        "resume": 0.2830910384654999
+      }
+    },
+    {
+      "job_id": "jd-036",
+      "field": "marketing",
+      "tier": "strong",
+      "score": 0.4307919442653656,
+      "section_scores": {
+        "skills": 0.41547128558158875,
+        "experience": 0.44611260294914246
+      }
+    },
+    {
+      "job_id": "jd-036",
+      "field": "marketing",
+      "tier": "partial",
+      "score": 0.31658326983451845,
+      "section_scores": {
+        "skills": 0.28490734100341797,
+        "experience": 0.37905940413475037,
+        "projects": 0.2549828588962555
+      }
+    },
+    {
+      "job_id": "jd-036",
+      "field": "marketing",
+      "tier": "weak",
+      "score": 0.3108026087284088,
+      "section_scores": {
+        "skills": 0.29100942611694336,
+        "experience": 0.33059579133987427
+      }
+    },
+    {
+      "job_id": "jd-037",
+      "field": "sales",
+      "tier": "strong",
+      "score": 0.3548588156700134,
+      "section_scores": {
+        "skills": 0.3042535185813904,
+        "experience": 0.4054641127586365
+      }
+    },
+    {
+      "job_id": "jd-037",
+      "field": "sales",
+      "tier": "partial",
+      "score": 0.2616998255252838,
+      "section_scores": {
+        "skills": 0.2582657039165497,
+        "projects": 0.2685680687427521
+      }
+    },
+    {
+      "job_id": "jd-037",
+      "field": "sales",
+      "tier": "weak",
+      "score": 0.3201453685760498,
+      "section_scores": {
+        "resume": 0.3201453685760498
+      }
+    },
+    {
+      "job_id": "jd-038",
+      "field": "sales",
+      "tier": "strong",
+      "score": 0.3861538916826248,
+      "section_scores": {
+        "skills": 0.3839811384677887,
+        "experience": 0.38832664489746094
+      }
+    },
+    {
+      "job_id": "jd-038",
+      "field": "sales",
+      "tier": "partial",
+      "score": 0.3002275884151459,
+      "section_scores": {
+        "skills": 0.2953907549381256,
+        "experience": 0.30571064352989197,
+        "projects": 0.2989351451396942
+      }
+    },
+    {
+      "job_id": "jd-038",
+      "field": "sales",
+      "tier": "weak",
+      "score": 0.2392902970314026,
+      "section_scores": {
+        "skills": 0.20696058869361877,
+        "experience": 0.2716200053691864
+      }
+    },
+    {
+      "job_id": "jd-039",
+      "field": "sales",
+      "tier": "strong",
+      "score": 0.3208652213215828,
+      "section_scores": {
+        "skills": 0.2498738318681717,
+        "experience": 0.3918566107749939
+      }
+    },
+    {
+      "job_id": "jd-039",
+      "field": "sales",
+      "tier": "partial",
+      "score": 0.23787237207094827,
+      "section_scores": {
+        "skills": 0.22176210582256317,
+        "projects": 0.2700929045677185
+      }
+    },
+    {
+      "job_id": "jd-039",
+      "field": "sales",
+      "tier": "weak",
+      "score": 0.23218272626399994,
+      "section_scores": {
+        "resume": 0.23218272626399994
+      }
+    },
+    {
+      "job_id": "jd-040",
+      "field": "retail",
+      "tier": "strong",
+      "score": 0.31195271760225296,
+      "section_scores": {
+        "skills": 0.19498081505298615,
+        "experience": 0.4289246201515198
+      }
+    },
+    {
+      "job_id": "jd-040",
+      "field": "retail",
+      "tier": "partial",
+      "score": 0.3659969598054886,
+      "section_scores": {
+        "skills": 0.3999456763267517,
+        "experience": 0.40671423077583313,
+        "projects": 0.21666498482227325
+      }
+    },
+    {
+      "job_id": "jd-040",
+      "field": "retail",
+      "tier": "weak",
+      "score": 0.3418179750442505,
+      "section_scores": {
+        "skills": 0.3627220392227173,
+        "experience": 0.3209139108657837
+      }
+    },
+    {
+      "job_id": "jd-041",
+      "field": "hospitality",
+      "tier": "strong",
+      "score": 0.3705008327960968,
+      "section_scores": {
+        "skills": 0.3069531321525574,
+        "experience": 0.43404853343963623
+      }
+    },
+    {
+      "job_id": "jd-041",
+      "field": "hospitality",
+      "tier": "partial",
+      "score": 0.24568591515223184,
+      "section_scores": {
+        "skills": 0.25978079438209534,
+        "projects": 0.21749615669250488
+      }
+    },
+    {
+      "job_id": "jd-041",
+      "field": "hospitality",
+      "tier": "weak",
+      "score": 0.34518998861312866,
+      "section_scores": {
+        "resume": 0.34518998861312866
+      }
+    },
+    {
+      "job_id": "jd-042",
+      "field": "hospitality",
+      "tier": "strong",
+      "score": 0.40495090186595917,
+      "section_scores": {
+        "skills": 0.4045755863189697,
+        "experience": 0.4053262174129486
+      }
+    },
+    {
+      "job_id": "jd-042",
+      "field": "hospitality",
+      "tier": "partial",
+      "score": 0.2918516993522644,
+      "section_scores": {
+        "skills": 0.2661038041114807,
+        "experience": 0.3342563807964325,
+        "projects": 0.2585381269454956
+      }
+    },
+    {
+      "job_id": "jd-042",
+      "field": "hospitality",
+      "tier": "weak",
+      "score": 0.2836111932992935,
+      "section_scores": {
+        "skills": 0.27581724524497986,
+        "experience": 0.2914051413536072
+      }
+    },
+    {
+      "job_id": "jd-043",
+      "field": "hospitality",
+      "tier": "strong",
+      "score": 0.3578799217939377,
+      "section_scores": {
+        "skills": 0.31483522057533264,
+        "experience": 0.4009246230125427
+      }
+    },
+    {
+      "job_id": "jd-043",
+      "field": "hospitality",
+      "tier": "partial",
+      "score": 0.27287364999453223,
+      "section_scores": {
+        "skills": 0.256351500749588,
+        "projects": 0.3059179484844208
+      }
+    },
+    {
+      "job_id": "jd-043",
+      "field": "hospitality",
+      "tier": "weak",
+      "score": 0.3413598835468292,
+      "section_scores": {
+        "resume": 0.3413598835468292
+      }
+    },
+    {
+      "job_id": "jd-044",
+      "field": "education",
+      "tier": "strong",
+      "score": 0.357761487364769,
+      "section_scores": {
+        "skills": 0.2978127896785736,
+        "experience": 0.41771018505096436
+      }
+    },
+    {
+      "job_id": "jd-044",
+      "field": "education",
+      "tier": "partial",
+      "score": 0.3435097634792328,
+      "section_scores": {
+        "skills": 0.3106729984283447,
+        "experience": 0.4050552248954773,
+        "projects": 0.2860923707485199
+      }
+    },
+    {
+      "job_id": "jd-044",
+      "field": "education",
+      "tier": "weak",
+      "score": 0.23544006794691086,
+      "section_scores": {
+        "skills": 0.1779450923204422,
+        "experience": 0.2929350435733795
+      }
+    },
+    {
+      "job_id": "jd-045",
+      "field": "education",
+      "tier": "strong",
+      "score": 0.41205550730228424,
+      "section_scores": {
+        "skills": 0.4010920226573944,
+        "experience": 0.4230189919471741
+      }
+    },
+    {
+      "job_id": "jd-045",
+      "field": "education",
+      "tier": "partial",
+      "score": 0.2859238783518473,
+      "section_scores": {
+        "skills": 0.2942653000354767,
+        "projects": 0.2692410349845886
+      }
+    },
+    {
+      "job_id": "jd-045",
+      "field": "education",
+      "tier": "weak",
+      "score": 0.3283732831478119,
+      "section_scores": {
+        "resume": 0.3283732831478119
+      }
+    },
+    {
+      "job_id": "jd-046",
+      "field": "education",
+      "tier": "strong",
+      "score": 0.35894012451171875,
+      "section_scores": {
+        "skills": 0.3442050814628601,
+        "experience": 0.3736751675605774
+      }
+    },
+    {
+      "job_id": "jd-046",
+      "field": "education",
+      "tier": "partial",
+      "score": 0.35766215324401857,
+      "section_scores": {
+        "skills": 0.3444901406764984,
+        "experience": 0.39423587918281555,
+        "projects": 0.31085872650146484
+      }
+    },
+    {
+      "job_id": "jd-046",
+      "field": "education",
+      "tier": "weak",
+      "score": 0.30209116637706757,
+      "section_scores": {
+        "skills": 0.28376832604408264,
+        "experience": 0.3204140067100525
+      }
+    },
+    {
+      "job_id": "jd-047",
+      "field": "education",
+      "tier": "strong",
+      "score": 0.3703213930130005,
+      "section_scores": {
+        "skills": 0.34225624799728394,
+        "experience": 0.39838653802871704
+      }
+    },
+    {
+      "job_id": "jd-047",
+      "field": "education",
+      "tier": "partial",
+      "score": 0.23218531409899393,
+      "section_scores": {
+        "skills": 0.1948670595884323,
+        "projects": 0.3068218231201172
+      }
+    },
+    {
+      "job_id": "jd-047",
+      "field": "education",
+      "tier": "weak",
+      "score": 0.3436691462993622,
+      "section_scores": {
+        "resume": 0.3436691462993622
+      }
+    },
+    {
+      "job_id": "jd-048",
+      "field": "people",
+      "tier": "strong",
+      "score": 0.40329162776470184,
+      "section_scores": {
+        "skills": 0.3785993754863739,
+        "experience": 0.4279838800430298
+      }
+    },
+    {
+      "job_id": "jd-048",
+      "field": "people",
+      "tier": "partial",
+      "score": 0.32342371344566345,
+      "section_scores": {
+        "skills": 0.29789841175079346,
+        "experience": 0.35989052057266235,
+        "projects": 0.30154070258140564
+      }
+    },
+    {
+      "job_id": "jd-048",
+      "field": "people",
+      "tier": "weak",
+      "score": 0.317437082529068,
+      "section_scores": {
+        "skills": 0.31234344840049744,
+        "experience": 0.32253071665763855
+      }
+    },
+    {
+      "job_id": "jd-049",
+      "field": "people",
+      "tier": "strong",
+      "score": 0.3706425130367279,
+      "section_scores": {
+        "skills": 0.31319448351860046,
+        "experience": 0.42809054255485535
+      }
+    },
+    {
+      "job_id": "jd-049",
+      "field": "people",
+      "tier": "partial",
+      "score": 0.2851114769776662,
+      "section_scores": {
+        "skills": 0.27756038308143616,
+        "projects": 0.30021366477012634
+      }
+    },
+    {
+      "job_id": "jd-049",
+      "field": "people",
+      "tier": "weak",
+      "score": 0.25818392634391785,
+      "section_scores": {
+        "skills": 0.25818392634391785
+      }
+    },
+    {
+      "job_id": "jd-050",
+      "field": "people",
+      "tier": "strong",
+      "score": 0.40110860764980316,
+      "section_scores": {
+        "skills": 0.40593042969703674,
+        "experience": 0.3962867856025696
+      }
+    },
+    {
+      "job_id": "jd-050",
+      "field": "people",
+      "tier": "partial",
+      "score": 0.3044718444347382,
+      "section_scores": {
+        "skills": 0.2805878818035126,
+        "experience": 0.3603668510913849,
+        "projects": 0.24044975638389587
+      }
+    },
+    {
+      "job_id": "jd-050",
+      "field": "people",
+      "tier": "weak",
+      "score": 0.30810345709323883,
+      "section_scores": {
+        "skills": 0.28009024262428284,
+        "experience": 0.3361166715621948
+      }
+    },
+    {
+      "job_id": "jd-051",
+      "field": "legal",
+      "tier": "strong",
+      "score": 0.3249296545982361,
+      "section_scores": {
+        "skills": 0.2535001337528229,
+        "experience": 0.3963591754436493
+      }
+    },
+    {
+      "job_id": "jd-051",
+      "field": "legal",
+      "tier": "partial",
+      "score": 0.28436683615048725,
+      "section_scores": {
+        "skills": 0.2861911952495575,
+        "projects": 0.2807181179523468
+      }
+    },
+    {
+      "job_id": "jd-051",
+      "field": "legal",
+      "tier": "weak",
+      "score": 0.2832329571247101,
+      "section_scores": {
+        "resume": 0.2832329571247101
+      }
+    },
+    {
+      "job_id": "jd-052",
+      "field": "legal",
+      "tier": "strong",
+      "score": 0.4497341811656952,
+      "section_scores": {
+        "skills": 0.45250484347343445,
+        "experience": 0.44696351885795593
+      }
+    },
+    {
+      "job_id": "jd-052",
+      "field": "legal",
+      "tier": "partial",
+      "score": 0.34593474864959717,
+      "section_scores": {
+        "skills": 0.3228013813495636,
+        "experience": 0.3917568624019623,
+        "projects": 0.3005572557449341
+      }
+    },
+    {
+      "job_id": "jd-052",
+      "field": "legal",
+      "tier": "weak",
+      "score": 0.3129671961069107,
+      "section_scores": {
+        "skills": 0.2948320508003235,
+        "experience": 0.3311023414134979
+      }
+    },
+    {
+      "job_id": "jd-053",
+      "field": "legal",
+      "tier": "strong",
+      "score": 0.38339951634407043,
+      "section_scores": {
+        "skills": 0.3390677869319916,
+        "experience": 0.4277312457561493
+      }
+    },
+    {
+      "job_id": "jd-053",
+      "field": "legal",
+      "tier": "partial",
+      "score": 0.2741738160451253,
+      "section_scores": {
+        "skills": 0.27134838700294495,
+        "projects": 0.2798246741294861
+      }
+    },
+    {
+      "job_id": "jd-053",
+      "field": "legal",
+      "tier": "weak",
+      "score": 0.3396590054035187,
+      "section_scores": {
+        "resume": 0.3396590054035187
+      }
+    },
+    {
+      "job_id": "jd-054",
+      "field": "trades",
+      "tier": "strong",
+      "score": 0.43617820739746094,
+      "section_scores": {
+        "skills": 0.4421449601650238,
+        "experience": 0.43021145462989807
+      }
+    },
+    {
+      "job_id": "jd-054",
+      "field": "trades",
+      "tier": "partial",
+      "score": 0.3258509933948517,
+      "section_scores": {
+        "skills": 0.3091287314891815,
+        "experience": 0.3629246950149536,
+        "projects": 0.28514811396598816
+      }
+    },
+    {
+      "job_id": "jd-054",
+      "field": "trades",
+      "tier": "weak",
+      "score": 0.3069505840539932,
+      "section_scores": {
+        "skills": 0.2895849943161011,
+        "experience": 0.3243161737918854
+      }
+    },
+    {
+      "job_id": "jd-055",
+      "field": "trades",
+      "tier": "strong",
+      "score": 0.3362923413515091,
+      "section_scores": {
+        "skills": 0.2905959188938141,
+        "experience": 0.3819887638092041
+      }
+    },
+    {
+      "job_id": "jd-055",
+      "field": "trades",
+      "tier": "partial",
+      "score": 0.22213492790857947,
+      "section_scores": {
+        "skills": 0.23289074003696442,
+        "projects": 0.2006233036518097
+      }
+    },
+    {
+      "job_id": "jd-055",
+      "field": "trades",
+      "tier": "weak",
+      "score": 0.2685709297657013,
+      "section_scores": {
+        "resume": 0.2685709297657013
+      }
+    },
+    {
+      "job_id": "jd-056",
+      "field": "trades",
+      "tier": "strong",
+      "score": 0.3753517270088196,
+      "section_scores": {
+        "skills": 0.37721267342567444,
+        "experience": 0.3734907805919647
+      }
+    },
+    {
+      "job_id": "jd-056",
+      "field": "trades",
+      "tier": "partial",
+      "score": 0.3491645395755768,
+      "section_scores": {
+        "skills": 0.3711988627910614,
+        "experience": 0.3545210063457489,
+        "projects": 0.2943829596042633
+      }
+    },
+    {
+      "job_id": "jd-056",
+      "field": "trades",
+      "tier": "weak",
+      "score": 0.28738416731357574,
+      "section_scores": {
+        "skills": 0.2710046172142029,
+        "experience": 0.3037637174129486
+      }
+    },
+    {
+      "job_id": "jd-057",
+      "field": "trades",
+      "tier": "strong",
+      "score": 0.37179622054100037,
+      "section_scores": {
+        "skills": 0.3441011905670166,
+        "experience": 0.39949125051498413
+      }
+    },
+    {
+      "job_id": "jd-057",
+      "field": "trades",
+      "tier": "partial",
+      "score": 0.30474746227264404,
+      "section_scores": {
+        "skills": 0.3132689297199249,
+        "projects": 0.2877045273780823
+      }
+    },
+    {
+      "job_id": "jd-057",
+      "field": "trades",
+      "tier": "weak",
+      "score": 0.31555503606796265,
+      "section_scores": {
+        "resume": 0.31555503606796265
+      }
+    },
+    {
+      "job_id": "jd-058",
+      "field": "operations",
+      "tier": "strong",
+      "score": 0.3589698374271393,
+      "section_scores": {
+        "skills": 0.35084906220436096,
+        "experience": 0.3670906126499176
+      }
+    },
+    {
+      "job_id": "jd-058",
+      "field": "operations",
+      "tier": "partial",
+      "score": 0.2503326803445816,
+      "section_scores": {
+        "skills": 0.2136368751525879,
+        "experience": 0.2952498197555542,
+        "projects": 0.23389001190662384
+      }
+    },
+    {
+      "job_id": "jd-058",
+      "field": "operations",
+      "tier": "weak",
+      "score": 0.2794374153017998,
+      "section_scores": {
+        "skills": 0.2461128979921341,
+        "experience": 0.31276193261146545
+      }
+    },
+    {
+      "job_id": "jd-059",
+      "field": "operations",
+      "tier": "strong",
+      "score": 0.3145691752433777,
+      "section_scores": {
+        "skills": 0.209085613489151,
+        "experience": 0.42005273699760437
+      }
+    },
+    {
+      "job_id": "jd-059",
+      "field": "operations",
+      "tier": "partial",
+      "score": 0.22594455381234485,
+      "section_scores": {
+        "skills": 0.22131691873073578,
+        "projects": 0.23519982397556305
+      }
+    },
+    {
+      "job_id": "jd-059",
+      "field": "operations",
+      "tier": "weak",
+      "score": 0.3368167579174042,
+      "section_scores": {
+        "resume": 0.3368167579174042
+      }
+    },
+    {
+      "job_id": "jd-060",
+      "field": "operations",
+      "tier": "strong",
+      "score": 0.396122008562088,
+      "section_scores": {
+        "skills": 0.38391631841659546,
+        "experience": 0.40832769870758057
+      }
+    },
+    {
+      "job_id": "jd-060",
+      "field": "operations",
+      "tier": "partial",
+      "score": 0.3033033490180969,
+      "section_scores": {
+        "skills": 0.30310553312301636,
+        "experience": 0.32205602526664734,
+        "projects": 0.2661936283111572
+      }
+    },
+    {
+      "job_id": "jd-060",
+      "field": "operations",
+      "tier": "weak",
+      "score": 0.32669536769390106,
+      "section_scores": {
+        "skills": 0.31103140115737915,
+        "experience": 0.342359334230423
+      }
+    },
+    {
+      "job_id": "jd-061",
+      "field": "operations",
+      "tier": "strong",
+      "score": 0.33469973504543304,
+      "section_scores": {
+        "skills": 0.2964172065258026,
+        "experience": 0.3729822635650635
+      }
+    },
+    {
+      "job_id": "jd-061",
+      "field": "operations",
+      "tier": "partial",
+      "score": 0.2689129511515299,
+      "section_scores": {
+        "skills": 0.27593371272087097,
+        "projects": 0.2548714280128479
+      }
+    },
+    {
+      "job_id": "jd-061",
+      "field": "operations",
+      "tier": "weak",
+      "score": 0.31359565258026123,
+      "section_scores": {
+        "resume": 0.31359565258026123
+      }
+    },
+    {
+      "job_id": "jd-062",
+      "field": "admin",
+      "tier": "strong",
+      "score": 0.35017867386341095,
+      "section_scores": {
+        "skills": 0.3201517164707184,
+        "experience": 0.3802056312561035
+      }
+    },
+    {
+      "job_id": "jd-062",
+      "field": "admin",
+      "tier": "partial",
+      "score": 0.24670277535915375,
+      "section_scores": {
+        "skills": 0.24708350002765656,
+        "experience": 0.26377108693122864,
+        "projects": 0.21180470287799835
+      }
+    },
+    {
+      "job_id": "jd-062",
+      "field": "admin",
+      "tier": "weak",
+      "score": 0.2579614222049713,
+      "section_scores": {
+        "skills": 0.2636255919933319,
+        "experience": 0.2522972524166107
+      }
+    },
+    {
+      "job_id": "jd-063",
+      "field": "admin",
+      "tier": "strong",
+      "score": 0.32005880773067474,
+      "section_scores": {
+        "skills": 0.2344534695148468,
+        "experience": 0.4056641459465027
+      }
+    },
+    {
+      "job_id": "jd-063",
+      "field": "admin",
+      "tier": "partial",
+      "score": 0.21831293900807697,
+      "section_scores": {
+        "skills": 0.2144465297460556,
+        "projects": 0.22604575753211975
+      }
+    },
+    {
+      "job_id": "jd-063",
+      "field": "admin",
+      "tier": "weak",
+      "score": 0.29018664360046387,
+      "section_scores": {
+        "resume": 0.29018664360046387
+      }
+    },
+    {
+      "job_id": "jd-064",
+      "field": "public service",
+      "tier": "strong",
+      "score": 0.37882307171821594,
+      "section_scores": {
+        "skills": 0.35243773460388184,
+        "experience": 0.40520840883255005
+      }
+    },
+    {
+      "job_id": "jd-064",
+      "field": "public service",
+      "tier": "partial",
+      "score": 0.2982802450656891,
+      "section_scores": {
+        "skills": 0.3157790005207062,
+        "experience": 0.3373207449913025,
+        "projects": 0.1852017343044281
+      }
+    },
+    {
+      "job_id": "jd-064",
+      "field": "public service",
+      "tier": "weak",
+      "score": 0.2419280782341957,
+      "section_scores": {
+        "skills": 0.17013348639011383,
+        "experience": 0.3137226700782776
+      }
+    },
+    {
+      "job_id": "jd-065",
+      "field": "public service",
+      "tier": "strong",
+      "score": 0.3245124816894531,
+      "section_scores": {
+        "skills": 0.2689930200576782,
+        "experience": 0.380031943321228
+      }
+    },
+    {
+      "job_id": "jd-065",
+      "field": "public service",
+      "tier": "partial",
+      "score": 0.25811251997947693,
+      "section_scores": {
+        "skills": 0.2625294029712677,
+        "projects": 0.24927875399589539
+      }
+    },
+    {
+      "job_id": "jd-065",
+      "field": "public service",
+      "tier": "weak",
+      "score": 0.2984914183616638,
+      "section_scores": {
+        "resume": 0.2984914183616638
+      }
+    },
+    {
+      "job_id": "jd-066",
+      "field": "nonprofit",
+      "tier": "strong",
+      "score": 0.4384898245334625,
+      "section_scores": {
+        "skills": 0.4445195496082306,
+        "experience": 0.43246009945869446
+      }
+    },
+    {
+      "job_id": "jd-066",
+      "field": "nonprofit",
+      "tier": "partial",
+      "score": 0.33235808014869694,
+      "section_scores": {
+        "skills": 0.2907909154891968,
+        "experience": 0.3805679976940155,
+        "projects": 0.31907257437705994
+      }
+    },
+    {
+      "job_id": "jd-066",
+      "field": "nonprofit",
+      "tier": "weak",
+      "score": 0.2510213777422905,
+      "section_scores": {
+        "skills": 0.17848311364650726,
+        "experience": 0.32355964183807373
+      }
+    },
+    {
+      "job_id": "jd-067",
+      "field": "real estate",
+      "tier": "strong",
+      "score": 0.3775988817214966,
+      "section_scores": {
+        "skills": 0.3309369385242462,
+        "experience": 0.42426082491874695
+      }
+    },
+    {
+      "job_id": "jd-067",
+      "field": "real estate",
+      "tier": "partial",
+      "score": 0.2524051467577616,
+      "section_scores": {
+        "skills": 0.26413819193840027,
+        "projects": 0.22893905639648438
+      }
+    },
+    {
+      "job_id": "jd-067",
+      "field": "real estate",
+      "tier": "weak",
+      "score": 0.34472575783729553,
+      "section_scores": {
+        "resume": 0.34472575783729553
+      }
+    },
+    {
+      "job_id": "jd-068",
+      "field": "insurance",
+      "tier": "strong",
+      "score": 0.38565661013126373,
+      "section_scores": {
+        "skills": 0.35110244154930115,
+        "experience": 0.4202107787132263
+      }
+    },
+    {
+      "job_id": "jd-068",
+      "field": "insurance",
+      "tier": "partial",
+      "score": 0.32165207564830783,
+      "section_scores": {
+        "skills": 0.3025989532470703,
+        "experience": 0.3856593668460846,
+        "projects": 0.2317437380552292
+      }
+    },
+    {
+      "job_id": "jd-068",
+      "field": "insurance",
+      "tier": "weak",
+      "score": 0.2644682303071022,
+      "section_scores": {
+        "skills": 0.23969022929668427,
+        "experience": 0.28924623131752014
+      }
+    },
+    {
+      "job_id": "jd-069",
+      "field": "science",
+      "tier": "strong",
+      "score": 0.3331374078989029,
+      "section_scores": {
+        "skills": 0.28355303406715393,
+        "experience": 0.38272178173065186
+      }
+    },
+    {
+      "job_id": "jd-069",
+      "field": "science",
+      "tier": "partial",
+      "score": 0.23225264747937518,
+      "section_scores": {
+        "skills": 0.25531071424484253,
+        "projects": 0.18613651394844055
+      }
+    },
+    {
+      "job_id": "jd-069",
+      "field": "science",
+      "tier": "weak",
+      "score": 0.3066970109939575,
+      "section_scores": {
+        "resume": 0.3066970109939575
+      }
+    }
+  ]
+}
