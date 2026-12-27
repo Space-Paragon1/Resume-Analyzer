@@ -1,0 +1,2036 @@
+{
+  "rows": [
+    {
+      "job_id": "jd-000",
+      "field": "software",
+      "tier": "strong",
+      "semantic": 0.4140741295140723,
+      "coverage": 0.3694444444444444,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-000",
+      "field": "software",
+      "tier": "partial",
+      "semantic": 0.3461342296976111,
+      "coverage": 0.14259259259259258,
+      "years_fit": 0.26666666666666666
+    },
+    {
+      "job_id": "jd-000",
+      "field": "software",
+      "tier": "weak",
+      "semantic": 0.2688188699276551,
+      "coverage": 0.027777777777777776,
+      "years_fit": 0.0
+    },
+    {
+      "job_id": "jd-001",
+      "field": "software",
+      "tier": "strong",
+      "semantic": 0.38943455198450994,
+      "coverage": 0.4275000000000001,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-001",
+      "field": "software",
+      "tier": "partial",
+      "semantic": 0.3043339197231712,
+      "coverage": 0.3258333333333333,
+      "years_fit": 0.54
+    },
+    {
+      "job_id": "jd-001",
+      "field": "software",
+      "tier": "weak",
+      "semantic": 0.3170709798441213,
+      "coverage": 0.0325,
+      "years_fit": 0.02
+    },
+    {
+      "job_id": "jd-002",
+      "field": "software",
+      "tier": "strong",
+      "semantic": 0.4532685284186335,
+      "coverage": 0.4502801120448178,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-002",
+      "field": "software",
+      "tier": "partial",
+      "semantic": 0.2663854193484899,
+      "coverage": 0.12254901960784312,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-002",
+      "field": "software",
+      "tier": "weak",
+      "semantic": 0.22364189092395376,
+      "coverage": 0.0,
+      "years_fit": 0.0
+    },
+    {
+      "job_id": "jd-003",
+      "field": "software",
+      "tier": "strong",
+      "semantic": 0.4289000219561988,
+      "coverage": 0.4313095238095238,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-003",
+      "field": "software",
+      "tier": "partial",
+      "semantic": 0.2877136444655695,
+      "coverage": 0.36428571428571427,
+      "years_fit": 0.54
+    },
+    {
+      "job_id": "jd-003",
+      "field": "software",
+      "tier": "weak",
+      "semantic": 0.3419504001115759,
+      "coverage": 0.10238095238095238,
+      "years_fit": 0.76
+    },
+    {
+      "job_id": "jd-004",
+      "field": "software",
+      "tier": "strong",
+      "semantic": 0.4957344014729772,
+      "coverage": 0.5495798319327732,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-004",
+      "field": "software",
+      "tier": "partial",
+      "semantic": 0.3606005068620046,
+      "coverage": 0.2637254901960784,
+      "years_fit": 0.7999999999999999
+    },
+    {
+      "job_id": "jd-004",
+      "field": "software",
+      "tier": "weak",
+      "semantic": 0.2886323127718199,
+      "coverage": 0.0392156862745098,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-005",
+      "field": "data",
+      "tier": "strong",
+      "semantic": 0.3871203501398365,
+      "coverage": 0.44206349206349216,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-005",
+      "field": "data",
+      "tier": "partial",
+      "semantic": 0.29646836347464056,
+      "coverage": 0.13015873015873017,
+      "years_fit": 0.3666666666666667
+    },
+    {
+      "job_id": "jd-005",
+      "field": "data",
+      "tier": "weak",
+      "semantic": 0.3067049397776524,
+      "coverage": 0.01904761904761905,
+      "years_fit": 0.0
+    },
+    {
+      "job_id": "jd-006",
+      "field": "data",
+      "tier": "strong",
+      "semantic": 0.376991718673884,
+      "coverage": 0.2847796143250689,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-006",
+      "field": "data",
+      "tier": "partial",
+      "semantic": 0.31089347603160944,
+      "coverage": 0.22821395775941233,
+      "years_fit": 0.4
+    },
+    {
+      "job_id": "jd-006",
+      "field": "data",
+      "tier": "weak",
+      "semantic": 0.2731615392797029,
+      "coverage": 0.08402203856749312,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-007",
+      "field": "data",
+      "tier": "strong",
+      "semantic": 0.3671791068174773,
+      "coverage": 0.4225,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-007",
+      "field": "data",
+      "tier": "partial",
+      "semantic": 0.30629393665326965,
+      "coverage": 0.37666666666666676,
+      "years_fit": 0.52
+    },
+    {
+      "job_id": "jd-007",
+      "field": "data",
+      "tier": "weak",
+      "semantic": 0.33500565785086817,
+      "coverage": 0.155,
+      "years_fit": 0.4
+    },
+    {
+      "job_id": "jd-008",
+      "field": "data",
+      "tier": "strong",
+      "semantic": 0.3545685623740327,
+      "coverage": 0.2728291316526611,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-008",
+      "field": "data",
+      "tier": "partial",
+      "semantic": 0.24934738765245879,
+      "coverage": 0.12815126050420167,
+      "years_fit": 0.3666666666666667
+    },
+    {
+      "job_id": "jd-008",
+      "field": "data",
+      "tier": "weak",
+      "semantic": 0.23316639086938107,
+      "coverage": 0.06372549019607843,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-009",
+      "field": "security",
+      "tier": "strong",
+      "semantic": 0.43890053701569454,
+      "coverage": 0.42087301587301584,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-009",
+      "field": "security",
+      "tier": "partial",
+      "semantic": 0.36502437340388505,
+      "coverage": 0.4042063492063492,
+      "years_fit": 0.45
+    },
+    {
+      "job_id": "jd-009",
+      "field": "security",
+      "tier": "weak",
+      "semantic": 0.31134396875804327,
+      "coverage": 0.019047619047619046,
+      "years_fit": 0.43333333333333335
+    },
+    {
+      "job_id": "jd-010",
+      "field": "security",
+      "tier": "strong",
+      "semantic": 0.39889529148786096,
+      "coverage": 0.4783549783549784,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-010",
+      "field": "security",
+      "tier": "partial",
+      "semantic": 0.26677223127335314,
+      "coverage": 0.1932900432900433,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-010",
+      "field": "security",
+      "tier": "weak",
+      "semantic": 0.3235711434390396,
+      "coverage": 0.0303030303030303,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-011",
+      "field": "it",
+      "tier": "strong",
+      "semantic": 0.38733219396736884,
+      "coverage": 0.4415178571428572,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-011",
+      "field": "it",
+      "tier": "partial",
+      "semantic": 0.3085309844119129,
+      "coverage": 0.33958333333333335,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-011",
+      "field": "it",
+      "tier": "weak",
+      "semantic": 0.23533374205645588,
+      "coverage": 0.03645833333333333,
+      "years_fit": 0.35
+    },
+    {
+      "job_id": "jd-012",
+      "field": "it",
+      "tier": "strong",
+      "semantic": 0.4436409818961864,
+      "coverage": 0.3194444444444444,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-012",
+      "field": "it",
+      "tier": "partial",
+      "semantic": 0.3429908339080848,
+      "coverage": 0.22685185185185183,
+      "years_fit": 0.7000000000000001
+    },
+    {
+      "job_id": "jd-012",
+      "field": "it",
+      "tier": "weak",
+      "semantic": 0.26937632039776,
+      "coverage": 0.05092592592592592,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-013",
+      "field": "product",
+      "tier": "strong",
+      "semantic": 0.3519863908868709,
+      "coverage": 0.3969924812030076,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-013",
+      "field": "product",
+      "tier": "partial",
+      "semantic": 0.2362465617879656,
+      "coverage": 0.22205513784461153,
+      "years_fit": 0.65
+    },
+    {
+      "job_id": "jd-013",
+      "field": "product",
+      "tier": "weak",
+      "semantic": 0.3126073016692664,
+      "coverage": 0.1824561403508772,
+      "years_fit": 0.0
+    },
+    {
+      "job_id": "jd-014",
+      "field": "design",
+      "tier": "strong",
+      "semantic": 0.47615973074590007,
+      "coverage": 0.41904761904761906,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-014",
+      "field": "design",
+      "tier": "partial",
+      "semantic": 0.31538238182503686,
+      "coverage": 0.16428571428571428,
+      "years_fit": 0.54
+    },
+    {
+      "job_id": "jd-014",
+      "field": "design",
+      "tier": "weak",
+      "semantic": 0.26608102303999726,
+      "coverage": 0.03837535014005602,
+      "years_fit": 0.0
+    },
+    {
+      "job_id": "jd-015",
+      "field": "design",
+      "tier": "strong",
+      "semantic": 0.4303261282258346,
+      "coverage": 0.49613095238095234,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-015",
+      "field": "design",
+      "tier": "partial",
+      "semantic": 0.34825019208622754,
+      "coverage": 0.37425595238095244,
+      "years_fit": 0.25
+    },
+    {
+      "job_id": "jd-015",
+      "field": "design",
+      "tier": "weak",
+      "semantic": 0.32619820156546886,
+      "coverage": 0.10625,
+      "years_fit": 0.45
+    },
+    {
+      "job_id": "jd-016",
+      "field": "software",
+      "tier": "strong",
+      "semantic": 0.4421093796069423,
+      "coverage": 0.4391133557800224,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-016",
+      "field": "software",
+      "tier": "partial",
+      "semantic": 0.34139497720636425,
+      "coverage": 0.22059483726150395,
+      "years_fit": 0.525
+    },
+    {
+      "job_id": "jd-016",
+      "field": "software",
+      "tier": "weak",
+      "semantic": 0.21966347585742674,
+      "coverage": 0.0664983164983165,
+      "years_fit": 0.6
+    },
+    {
+      "job_id": "jd-017",
+      "field": "engineering",
+      "tier": "strong",
+      "semantic": 0.3936506884821345,
+      "coverage": 0.3606349206349206,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-017",
+      "field": "engineering",
+      "tier": "partial",
+      "semantic": 0.2588949481841553,
+      "coverage": 0.1403174603174603,
+      "years_fit": 0.7333333333333334
+    },
+    {
+      "job_id": "jd-017",
+      "field": "engineering",
+      "tier": "weak",
+      "semantic": 0.24895911722370748,
+      "coverage": 0.01111111111111111,
+      "years_fit": 0.0
+    },
+    {
+      "job_id": "jd-018",
+      "field": "engineering",
+      "tier": "strong",
+      "semantic": 0.4208745537935017,
+      "coverage": 0.39229024943310653,
+      "years_fit": 0.96
+    },
+    {
+      "job_id": "jd-018",
+      "field": "engineering",
+      "tier": "partial",
+      "semantic": 0.35491957526619194,
+      "coverage": 0.26349206349206356,
+      "years_fit": 0.2
+    },
+    {
+      "job_id": "jd-018",
+      "field": "engineering",
+      "tier": "weak",
+      "semantic": 0.35336200454246225,
+      "coverage": 0.17233560090702948,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-019",
+      "field": "engineering",
+      "tier": "strong",
+      "semantic": 0.41547654316586957,
+      "coverage": 0.3354166666666667,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-019",
+      "field": "engineering",
+      "tier": "partial",
+      "semantic": 0.33346390463201336,
+      "coverage": 0.3270833333333334,
+      "years_fit": 0.5428571428571428
+    },
+    {
+      "job_id": "jd-019",
+      "field": "engineering",
+      "tier": "weak",
+      "semantic": 0.35017466785038925,
+      "coverage": 0.125,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-020",
+      "field": "engineering",
+      "tier": "strong",
+      "semantic": 0.485485240134574,
+      "coverage": 0.4271929824561404,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-020",
+      "field": "engineering",
+      "tier": "partial",
+      "semantic": 0.32355010268342405,
+      "coverage": 0.10964912280701752,
+      "years_fit": 0.5
+    },
+    {
+      "job_id": "jd-020",
+      "field": "engineering",
+      "tier": "weak",
+      "semantic": 0.285849223610099,
+      "coverage": 0.12280701754385963,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-021",
+      "field": "healthcare",
+      "tier": "strong",
+      "semantic": 0.41608695351871944,
+      "coverage": 0.3063492063492063,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-021",
+      "field": "healthcare",
+      "tier": "partial",
+      "semantic": 0.3507399410437578,
+      "coverage": 0.49158730158730163,
+      "years_fit": 0.3666666666666667
+    },
+    {
+      "job_id": "jd-021",
+      "field": "healthcare",
+      "tier": "weak",
+      "semantic": 0.4124511662742187,
+      "coverage": 0.1034920634920635,
+      "years_fit": 0.0
+    },
+    {
+      "job_id": "jd-022",
+      "field": "healthcare",
+      "tier": "strong",
+      "semantic": 0.4973781793828933,
+      "coverage": 0.26555555555555554,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-022",
+      "field": "healthcare",
+      "tier": "partial",
+      "semantic": 0.35938223352568976,
+      "coverage": 0.12777777777777777,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-022",
+      "field": "healthcare",
+      "tier": "weak",
+      "semantic": 0.3266290687425162,
+      "coverage": 0.06111111111111111,
+      "years_fit": 0.0
+    },
+    {
+      "job_id": "jd-023",
+      "field": "healthcare",
+      "tier": "strong",
+      "semantic": 0.39121933587800684,
+      "coverage": 0.23016983016983014,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-023",
+      "field": "healthcare",
+      "tier": "partial",
+      "semantic": 0.323126165805576,
+      "coverage": 0.32217782217782215,
+      "years_fit": 0.8
+    },
+    {
+      "job_id": "jd-023",
+      "field": "healthcare",
+      "tier": "weak",
+      "semantic": 0.3150976418613274,
+      "coverage": 0.11153846153846156,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-024",
+      "field": "healthcare",
+      "tier": "strong",
+      "semantic": 0.4845046325233475,
+      "coverage": 0.3657407407407407,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-024",
+      "field": "healthcare",
+      "tier": "partial",
+      "semantic": 0.42904987152794305,
+      "coverage": 0.13333333333333333,
+      "years_fit": 0.4666666666666666
+    },
+    {
+      "job_id": "jd-024",
+      "field": "healthcare",
+      "tier": "weak",
+      "semantic": 0.39806672840796664,
+      "coverage": 0.1601851851851852,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-025",
+      "field": "healthcare",
+      "tier": "strong",
+      "semantic": 0.44183137307041565,
+      "coverage": 0.37407407407407406,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-025",
+      "field": "healthcare",
+      "tier": "partial",
+      "semantic": 0.39578378082890253,
+      "coverage": 0.32962962962962966,
+      "years_fit": 0.48
+    },
+    {
+      "job_id": "jd-025",
+      "field": "healthcare",
+      "tier": "weak",
+      "semantic": 0.4024438316884793,
+      "coverage": 0.18148148148148147,
+      "years_fit": 0.82
+    },
+    {
+      "job_id": "jd-026",
+      "field": "healthcare",
+      "tier": "strong",
+      "semantic": 0.36901211895747105,
+      "coverage": 0.275974025974026,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-026",
+      "field": "healthcare",
+      "tier": "partial",
+      "semantic": 0.26931085828691725,
+      "coverage": 0.1366883116883117,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-026",
+      "field": "healthcare",
+      "tier": "weak",
+      "semantic": 0.2921755741699599,
+      "coverage": 0.05606060606060606,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-027",
+      "field": "finance",
+      "tier": "strong",
+      "semantic": 0.3936991385989269,
+      "coverage": 0.2857142857142857,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-027",
+      "field": "finance",
+      "tier": "partial",
+      "semantic": 0.2976227912020548,
+      "coverage": 0.27976190476190477,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-027",
+      "field": "finance",
+      "tier": "weak",
+      "semantic": 0.3264760966018095,
+      "coverage": 0.023809523809523808,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-028",
+      "field": "finance",
+      "tier": "strong",
+      "semantic": 0.4132383751372496,
+      "coverage": 0.40350877192982465,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-028",
+      "field": "finance",
+      "tier": "partial",
+      "semantic": 0.3508974209427833,
+      "coverage": 0.09035087719298246,
+      "years_fit": 0.4166666666666667
+    },
+    {
+      "job_id": "jd-028",
+      "field": "finance",
+      "tier": "weak",
+      "semantic": 0.30894495591972815,
+      "coverage": 0.0,
+      "years_fit": 0.6166666666666667
+    },
+    {
+      "job_id": "jd-029",
+      "field": "finance",
+      "tier": "strong",
+      "semantic": 0.4238042020888039,
+      "coverage": 0.2593567251461988,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-029",
+      "field": "finance",
+      "tier": "partial",
+      "semantic": 0.29750524792406285,
+      "coverage": 0.17660818713450294,
+      "years_fit": 0.6
+    },
+    {
+      "job_id": "jd-029",
+      "field": "finance",
+      "tier": "weak",
+      "semantic": 0.35769100735584897,
+      "coverage": 0.0,
+      "years_fit": 0.0
+    },
+    {
+      "job_id": "jd-030",
+      "field": "finance",
+      "tier": "strong",
+      "semantic": 0.4683785239855448,
+      "coverage": 0.47010582010582014,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-030",
+      "field": "finance",
+      "tier": "partial",
+      "semantic": 0.3996726563755881,
+      "coverage": 0.25767195767195766,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-030",
+      "field": "finance",
+      "tier": "weak",
+      "semantic": 0.28010416684443484,
+      "coverage": 0.0496031746031746,
+      "years_fit": 0.925
+    },
+    {
+      "job_id": "jd-031",
+      "field": "finance",
+      "tier": "strong",
+      "semantic": 0.40166923118250397,
+      "coverage": 0.42271062271062276,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-031",
+      "field": "finance",
+      "tier": "partial",
+      "semantic": 0.31181590456364683,
+      "coverage": 0.3838827838827839,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-031",
+      "field": "finance",
+      "tier": "weak",
+      "semantic": 0.3540028223646021,
+      "coverage": 0.04761904761904762,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-032",
+      "field": "finance",
+      "tier": "strong",
+      "semantic": 0.40739127106903006,
+      "coverage": 0.3527777777777778,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-032",
+      "field": "finance",
+      "tier": "partial",
+      "semantic": 0.3411735314475603,
+      "coverage": 0.17098765432098764,
+      "years_fit": 0.1
+    },
+    {
+      "job_id": "jd-032",
+      "field": "finance",
+      "tier": "weak",
+      "semantic": 0.34243310353726386,
+      "coverage": 0.0,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-033",
+      "field": "marketing",
+      "tier": "strong",
+      "semantic": 0.4181084452458649,
+      "coverage": 0.589075630252101,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-033",
+      "field": "marketing",
+      "tier": "partial",
+      "semantic": 0.3285628780517368,
+      "coverage": 0.4284313725490196,
+      "years_fit": 0.62
+    },
+    {
+      "job_id": "jd-033",
+      "field": "marketing",
+      "tier": "weak",
+      "semantic": 0.27967610548843036,
+      "coverage": 0.0,
+      "years_fit": 0.0
+    },
+    {
+      "job_id": "jd-034",
+      "field": "marketing",
+      "tier": "strong",
+      "semantic": 0.4612143676270518,
+      "coverage": 0.4608604845446951,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-034",
+      "field": "marketing",
+      "tier": "partial",
+      "semantic": 0.3600322546404705,
+      "coverage": 0.17761069340016708,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-034",
+      "field": "marketing",
+      "tier": "weak",
+      "semantic": 0.25613430345006155,
+      "coverage": 0.08546365914786967,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-035",
+      "field": "marketing",
+      "tier": "strong",
+      "semantic": 0.3832661450142041,
+      "coverage": 0.3293154761904762,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-035",
+      "field": "marketing",
+      "tier": "partial",
+      "semantic": 0.28481749678030605,
+      "coverage": 0.38452380952380955,
+      "years_fit": 0.35
+    },
+    {
+      "job_id": "jd-035",
+      "field": "marketing",
+      "tier": "weak",
+      "semantic": 0.2826244360767305,
+      "coverage": 0.057142857142857134,
+      "years_fit": 0.9
+    },
+    {
+      "job_id": "jd-036",
+      "field": "marketing",
+      "tier": "strong",
+      "semantic": 0.5145896085369305,
+      "coverage": 0.40070028011204484,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-036",
+      "field": "marketing",
+      "tier": "partial",
+      "semantic": 0.3692709635561846,
+      "coverage": 0.3292016806722689,
+      "years_fit": 0.38571428571428573
+    },
+    {
+      "job_id": "jd-036",
+      "field": "marketing",
+      "tier": "weak",
+      "semantic": 0.3399871888123158,
+      "coverage": 0.07598039215686275,
+      "years_fit": 0.0
+    },
+    {
+      "job_id": "jd-037",
+      "field": "sales",
+      "tier": "strong",
+      "semantic": 0.3579077555073632,
+      "coverage": 0.2948412698412699,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-037",
+      "field": "sales",
+      "tier": "partial",
+      "semantic": 0.25957803207415114,
+      "coverage": 0.2718253968253968,
+      "years_fit": 0.4
+    },
+    {
+      "job_id": "jd-037",
+      "field": "sales",
+      "tier": "weak",
+      "semantic": 0.3136663775122355,
+      "coverage": 0.061243386243386246,
+      "years_fit": 0.025
+    },
+    {
+      "job_id": "jd-038",
+      "field": "sales",
+      "tier": "strong",
+      "semantic": 0.4259910615336182,
+      "coverage": 0.28253968253968254,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-038",
+      "field": "sales",
+      "tier": "partial",
+      "semantic": 0.3136120497161507,
+      "coverage": 0.08412698412698412,
+      "years_fit": 0.7
+    },
+    {
+      "job_id": "jd-038",
+      "field": "sales",
+      "tier": "weak",
+      "semantic": 0.2558929831044287,
+      "coverage": 0.09206349206349206,
+      "years_fit": 0.0
+    },
+    {
+      "job_id": "jd-039",
+      "field": "sales",
+      "tier": "strong",
+      "semantic": 0.354881931035245,
+      "coverage": 0.3973710317460317,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-039",
+      "field": "sales",
+      "tier": "partial",
+      "semantic": 0.27891957751714463,
+      "coverage": 0.23035714285714287,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-039",
+      "field": "sales",
+      "tier": "weak",
+      "semantic": 0.22454475257240358,
+      "coverage": 0.06681547619047619,
+      "years_fit": 0.0
+    },
+    {
+      "job_id": "jd-040",
+      "field": "retail",
+      "tier": "strong",
+      "semantic": 0.3367545161335195,
+      "coverage": 0.4455026455026455,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-040",
+      "field": "retail",
+      "tier": "partial",
+      "semantic": 0.41414532649223923,
+      "coverage": 0.1931216931216931,
+      "years_fit": 0.9666666666666667
+    },
+    {
+      "job_id": "jd-040",
+      "field": "retail",
+      "tier": "weak",
+      "semantic": 0.3807438401291604,
+      "coverage": 0.11878306878306878,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-041",
+      "field": "hospitality",
+      "tier": "strong",
+      "semantic": 0.41946772023521617,
+      "coverage": 0.33236607142857144,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-041",
+      "field": "hospitality",
+      "tier": "partial",
+      "semantic": 0.2913643984504086,
+      "coverage": 0.3380208333333333,
+      "years_fit": 0.54
+    },
+    {
+      "job_id": "jd-041",
+      "field": "hospitality",
+      "tier": "weak",
+      "semantic": 0.385458682117791,
+      "coverage": 0.17061011904761905,
+      "years_fit": 0.24
+    },
+    {
+      "job_id": "jd-042",
+      "field": "hospitality",
+      "tier": "strong",
+      "semantic": 0.5114241650230007,
+      "coverage": 0.44583333333333336,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-042",
+      "field": "hospitality",
+      "tier": "partial",
+      "semantic": 0.3753536689438318,
+      "coverage": 0.21041666666666667,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-042",
+      "field": "hospitality",
+      "tier": "weak",
+      "semantic": 0.36320297694519943,
+      "coverage": 0.09166666666666667,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-043",
+      "field": "hospitality",
+      "tier": "strong",
+      "semantic": 0.42111745456586014,
+      "coverage": 0.4808441558441558,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-043",
+      "field": "hospitality",
+      "tier": "partial",
+      "semantic": 0.32908888060498875,
+      "coverage": 0.28744588744588745,
+      "years_fit": 0.275
+    },
+    {
+      "job_id": "jd-043",
+      "field": "hospitality",
+      "tier": "weak",
+      "semantic": 0.36803613512499916,
+      "coverage": 0.08712121212121211,
+      "years_fit": 0.4875
+    },
+    {
+      "job_id": "jd-044",
+      "field": "education",
+      "tier": "strong",
+      "semantic": 0.4032686915587295,
+      "coverage": 0.39479166666666665,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-044",
+      "field": "education",
+      "tier": "partial",
+      "semantic": 0.38443932097066535,
+      "coverage": 0.259375,
+      "years_fit": 0.6
+    },
+    {
+      "job_id": "jd-044",
+      "field": "education",
+      "tier": "weak",
+      "semantic": 0.24063898446885018,
+      "coverage": 0.1552083333333333,
+      "years_fit": 0.0
+    },
+    {
+      "job_id": "jd-045",
+      "field": "education",
+      "tier": "strong",
+      "semantic": 0.45887235827274153,
+      "coverage": 0.2933673469387755,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-045",
+      "field": "education",
+      "tier": "partial",
+      "semantic": 0.3665689315881815,
+      "coverage": 0.3685374149659864,
+      "years_fit": 0.5
+    },
+    {
+      "job_id": "jd-045",
+      "field": "education",
+      "tier": "weak",
+      "semantic": 0.3186839718270946,
+      "coverage": 0.14727891156462583,
+      "years_fit": 0.0
+    },
+    {
+      "job_id": "jd-046",
+      "field": "education",
+      "tier": "strong",
+      "semantic": 0.4878329320086373,
+      "coverage": 0.4805059523809524,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-046",
+      "field": "education",
+      "tier": "partial",
+      "semantic": 0.42411818179217253,
+      "coverage": 0.2638392857142857,
+      "years_fit": 0.9666666666666667
+    },
+    {
+      "job_id": "jd-046",
+      "field": "education",
+      "tier": "weak",
+      "semantic": 0.3251722682305057,
+      "coverage": 0.12514880952380952,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-047",
+      "field": "education",
+      "tier": "strong",
+      "semantic": 0.4318256828119047,
+      "coverage": 0.32982456140350874,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-047",
+      "field": "education",
+      "tier": "partial",
+      "semantic": 0.2711764013705154,
+      "coverage": 0.3324561403508771,
+      "years_fit": 0.35
+    },
+    {
+      "job_id": "jd-047",
+      "field": "education",
+      "tier": "weak",
+      "semantic": 0.369216957478784,
+      "coverage": 0.030701754385964907,
+      "years_fit": 0.5
+    },
+    {
+      "job_id": "jd-048",
+      "field": "people",
+      "tier": "strong",
+      "semantic": 0.4607223150160936,
+      "coverage": 0.45572916666666663,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-048",
+      "field": "people",
+      "tier": "partial",
+      "semantic": 0.33681970249425186,
+      "coverage": 0.12351190476190475,
+      "years_fit": 0.9333333333333332
+    },
+    {
+      "job_id": "jd-048",
+      "field": "people",
+      "tier": "weak",
+      "semantic": 0.3438447524566908,
+      "coverage": 0.0078125,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-049",
+      "field": "people",
+      "tier": "strong",
+      "semantic": 0.4255328089243075,
+      "coverage": 0.2901960784313726,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-049",
+      "field": "people",
+      "tier": "partial",
+      "semantic": 0.34371934802642934,
+      "coverage": 0.33137254901960783,
+      "years_fit": 0.4
+    },
+    {
+      "job_id": "jd-049",
+      "field": "people",
+      "tier": "weak",
+      "semantic": 0.2802968951033764,
+      "coverage": 0.0,
+      "years_fit": 0.0
+    },
+    {
+      "job_id": "jd-050",
+      "field": "people",
+      "tier": "strong",
+      "semantic": 0.4948528872235962,
+      "coverage": 0.4520833333333334,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-050",
+      "field": "people",
+      "tier": "partial",
+      "semantic": 0.3443310272434484,
+      "coverage": 0.14791666666666667,
+      "years_fit": 0.7428571428571429
+    },
+    {
+      "job_id": "jd-050",
+      "field": "people",
+      "tier": "weak",
+      "semantic": 0.33298205584287643,
+      "coverage": 0.071875,
+      "years_fit": 0.4428571428571429
+    },
+    {
+      "job_id": "jd-051",
+      "field": "legal",
+      "tier": "strong",
+      "semantic": 0.37989534151095605,
+      "coverage": 0.36052631578947364,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-051",
+      "field": "legal",
+      "tier": "partial",
+      "semantic": 0.32192604837717703,
+      "coverage": 0.3763157894736842,
+      "years_fit": 0.25
+    },
+    {
+      "job_id": "jd-051",
+      "field": "legal",
+      "tier": "weak",
+      "semantic": 0.30394940390870284,
+      "coverage": 0.05263157894736842,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-052",
+      "field": "legal",
+      "tier": "strong",
+      "semantic": 0.5011786096196138,
+      "coverage": 0.3910609857978279,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-052",
+      "field": "legal",
+      "tier": "partial",
+      "semantic": 0.38014122320495486,
+      "coverage": 0.23868003341687552,
+      "years_fit": 0.5875
+    },
+    {
+      "job_id": "jd-052",
+      "field": "legal",
+      "tier": "weak",
+      "semantic": 0.3388582103466259,
+      "coverage": 0.09456975772765246,
+      "years_fit": 0.2375
+    },
+    {
+      "job_id": "jd-053",
+      "field": "legal",
+      "tier": "strong",
+      "semantic": 0.45147831229463453,
+      "coverage": 0.385978835978836,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-053",
+      "field": "legal",
+      "tier": "partial",
+      "semantic": 0.34499890599695454,
+      "coverage": 0.21666666666666667,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-053",
+      "field": "legal",
+      "tier": "weak",
+      "semantic": 0.3439964019353427,
+      "coverage": 0.0,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-054",
+      "field": "trades",
+      "tier": "strong",
+      "semantic": 0.5409110247304565,
+      "coverage": 0.3895061728395062,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-054",
+      "field": "trades",
+      "tier": "partial",
+      "semantic": 0.3871746539546732,
+      "coverage": 0.35246913580246914,
+      "years_fit": 0.425
+    },
+    {
+      "job_id": "jd-054",
+      "field": "trades",
+      "tier": "weak",
+      "semantic": 0.351635716724814,
+      "coverage": 0.07592592592592594,
+      "years_fit": 0.825
+    },
+    {
+      "job_id": "jd-055",
+      "field": "trades",
+      "tier": "strong",
+      "semantic": 0.40217266951789377,
+      "coverage": 0.34910714285714284,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-055",
+      "field": "trades",
+      "tier": "partial",
+      "semantic": 0.27080855854586056,
+      "coverage": 0.2169642857142857,
+      "years_fit": 0.2
+    },
+    {
+      "job_id": "jd-055",
+      "field": "trades",
+      "tier": "weak",
+      "semantic": 0.29420493981417484,
+      "coverage": 0.020833333333333332,
+      "years_fit": 0.6
+    },
+    {
+      "job_id": "jd-056",
+      "field": "trades",
+      "tier": "strong",
+      "semantic": 0.46543155674790504,
+      "coverage": 0.5704948646125116,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-056",
+      "field": "trades",
+      "tier": "partial",
+      "semantic": 0.4368509129203599,
+      "coverage": 0.1485060690943044,
+      "years_fit": 0.9333333333333332
+    },
+    {
+      "job_id": "jd-056",
+      "field": "trades",
+      "tier": "weak",
+      "semantic": 0.3082345453058851,
+      "coverage": 0.11050420168067225,
+      "years_fit": 0.9333333333333332
+    },
+    {
+      "job_id": "jd-057",
+      "field": "trades",
+      "tier": "strong",
+      "semantic": 0.40213451292070124,
+      "coverage": 0.3119047619047619,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-057",
+      "field": "trades",
+      "tier": "partial",
+      "semantic": 0.3386622841553713,
+      "coverage": 0.23214285714285715,
+      "years_fit": 0.4625
+    },
+    {
+      "job_id": "jd-057",
+      "field": "trades",
+      "tier": "weak",
+      "semantic": 0.3272761643405944,
+      "coverage": 0.03333333333333333,
+      "years_fit": 0.45
+    },
+    {
+      "job_id": "jd-058",
+      "field": "operations",
+      "tier": "strong",
+      "semantic": 0.475852068439126,
+      "coverage": 0.4823979591836735,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-058",
+      "field": "operations",
+      "tier": "partial",
+      "semantic": 0.2989550343602896,
+      "coverage": 0.13707482993197279,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-058",
+      "field": "operations",
+      "tier": "weak",
+      "semantic": 0.3225044161081314,
+      "coverage": 0.03469387755102041,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-059",
+      "field": "operations",
+      "tier": "strong",
+      "semantic": 0.3733002212486769,
+      "coverage": 0.5608058608058607,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-059",
+      "field": "operations",
+      "tier": "partial",
+      "semantic": 0.2825743196303384,
+      "coverage": 0.4183150183150183,
+      "years_fit": 0.9400000000000001
+    },
+    {
+      "job_id": "jd-059",
+      "field": "operations",
+      "tier": "weak",
+      "semantic": 0.3694038546399066,
+      "coverage": 0.05128205128205128,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-060",
+      "field": "operations",
+      "tier": "strong",
+      "semantic": 0.4807168946055502,
+      "coverage": 0.3639880952380952,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-060",
+      "field": "operations",
+      "tier": "partial",
+      "semantic": 0.3425626939387414,
+      "coverage": 0.1845238095238095,
+      "years_fit": 0.26666666666666666
+    },
+    {
+      "job_id": "jd-060",
+      "field": "operations",
+      "tier": "weak",
+      "semantic": 0.3664816346918714,
+      "coverage": 0.14955357142857142,
+      "years_fit": 0.7999999999999999
+    },
+    {
+      "job_id": "jd-061",
+      "field": "operations",
+      "tier": "strong",
+      "semantic": 0.39783914978542023,
+      "coverage": 0.2900793650793651,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-061",
+      "field": "operations",
+      "tier": "partial",
+      "semantic": 0.33343963929151405,
+      "coverage": 0.15674603174603174,
+      "years_fit": 0.9666666666666667
+    },
+    {
+      "job_id": "jd-061",
+      "field": "operations",
+      "tier": "weak",
+      "semantic": 0.34035101627546643,
+      "coverage": 0.044444444444444446,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-062",
+      "field": "admin",
+      "tier": "strong",
+      "semantic": 0.38397905336072047,
+      "coverage": 0.2686111111111111,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-062",
+      "field": "admin",
+      "tier": "partial",
+      "semantic": 0.2685859681417545,
+      "coverage": 0.095,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-062",
+      "field": "admin",
+      "tier": "weak",
+      "semantic": 0.2759634633238117,
+      "coverage": 0.0,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-063",
+      "field": "admin",
+      "tier": "strong",
+      "semantic": 0.3517394944511611,
+      "coverage": 0.2198879551820728,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-063",
+      "field": "admin",
+      "tier": "partial",
+      "semantic": 0.24291941043974338,
+      "coverage": 0.12745098039215685,
+      "years_fit": 0.7999999999999999
+    },
+    {
+      "job_id": "jd-063",
+      "field": "admin",
+      "tier": "weak",
+      "semantic": 0.2926938651450749,
+      "coverage": 0.029411764705882353,
+      "years_fit": 0.0
+    },
+    {
+      "job_id": "jd-064",
+      "field": "public service",
+      "tier": "strong",
+      "semantic": 0.43970566946599215,
+      "coverage": 0.2596491228070176,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-064",
+      "field": "public service",
+      "tier": "partial",
+      "semantic": 0.3366028470415917,
+      "coverage": 0.212531328320802,
+      "years_fit": 0.3666666666666667
+    },
+    {
+      "job_id": "jd-064",
+      "field": "public service",
+      "tier": "weak",
+      "semantic": 0.26698468569370487,
+      "coverage": 0.041353383458646614,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-065",
+      "field": "public service",
+      "tier": "strong",
+      "semantic": 0.3285788028067304,
+      "coverage": 0.27848788638262323,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-065",
+      "field": "public service",
+      "tier": "partial",
+      "semantic": 0.26158970021867867,
+      "coverage": 0.24979114452798665,
+      "years_fit": 0.275
+    },
+    {
+      "job_id": "jd-065",
+      "field": "public service",
+      "tier": "weak",
+      "semantic": 0.31042466181835143,
+      "coverage": 0.07017543859649122,
+      "years_fit": 0.825
+    },
+    {
+      "job_id": "jd-066",
+      "field": "nonprofit",
+      "tier": "strong",
+      "semantic": 0.4882120148051442,
+      "coverage": 0.4208683473389355,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-066",
+      "field": "nonprofit",
+      "tier": "partial",
+      "semantic": 0.3663910885495464,
+      "coverage": 0.24761904761904763,
+      "years_fit": 0.7
+    },
+    {
+      "job_id": "jd-066",
+      "field": "nonprofit",
+      "tier": "weak",
+      "semantic": 0.27388886506045895,
+      "coverage": 0.07254901960784314,
+      "years_fit": 0.0
+    },
+    {
+      "job_id": "jd-067",
+      "field": "real estate",
+      "tier": "strong",
+      "semantic": 0.4339938070625067,
+      "coverage": 0.38431372549019605,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-067",
+      "field": "real estate",
+      "tier": "partial",
+      "semantic": 0.3039492102495084,
+      "coverage": 0.30196078431372547,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-067",
+      "field": "real estate",
+      "tier": "weak",
+      "semantic": 0.354627150343731,
+      "coverage": 0.052941176470588235,
+      "years_fit": 0.0
+    },
+    {
+      "job_id": "jd-068",
+      "field": "insurance",
+      "tier": "strong",
+      "semantic": 0.4731927932207953,
+      "coverage": 0.5946428571428571,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-068",
+      "field": "insurance",
+      "tier": "partial",
+      "semantic": 0.39648110748365006,
+      "coverage": 0.18244047619047618,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-068",
+      "field": "insurance",
+      "tier": "weak",
+      "semantic": 0.2901504305673056,
+      "coverage": 0.015625,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-069",
+      "field": "science",
+      "tier": "strong",
+      "semantic": 0.39011605501431834,
+      "coverage": 0.22961309523809523,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-069",
+      "field": "science",
+      "tier": "partial",
+      "semantic": 0.30034382197666026,
+      "coverage": 0.24404761904761904,
+      "years_fit": 1.0
+    },
+    {
+      "job_id": "jd-069",
+      "field": "science",
+      "tier": "weak",
+      "semantic": 0.3645563823138845,
+      "coverage": 0.1261904761904762,
+      "years_fit": 1.0
+    }
+  ],
+  "stuffed": {
+    "jd-000": {
+      "semantic": 0.30802138007205465,
+      "coverage": 0.027777777777777776,
+      "years_fit": 0.7333333333333334
+    },
+    "jd-001": {
+      "semantic": 0.35049044570940374,
+      "coverage": 0.0,
+      "years_fit": 0.0
+    },
+    "jd-002": {
+      "semantic": 0.27654808282273485,
+      "coverage": 0.0,
+      "years_fit": 1.0
+    },
+    "jd-003": {
+      "semantic": 0.3270220499899652,
+      "coverage": 0.0,
+      "years_fit": 0.0
+    },
+    "jd-004": {
+      "semantic": 0.2969521062714713,
+      "coverage": 0.0392156862745098,
+      "years_fit": 1.0
+    },
+    "jd-005": {
+      "semantic": 0.35897228295604383,
+      "coverage": 0.01904761904761905,
+      "years_fit": 0.0
+    },
+    "jd-006": {
+      "semantic": 0.3171494846134933,
+      "coverage": 0.08402203856749312,
+      "years_fit": 1.0
+    },
+    "jd-007": {
+      "semantic": 0.32665370177063674,
+      "coverage": 0.0,
+      "years_fit": 0.0
+    },
+    "jd-008": {
+      "semantic": 0.2646276796043946,
+      "coverage": 0.06372549019607843,
+      "years_fit": 1.0
+    },
+    "jd-009": {
+      "semantic": 0.35575226595941584,
+      "coverage": 0.0,
+      "years_fit": 0.0
+    },
+    "jd-010": {
+      "semantic": 0.33922134863678366,
+      "coverage": 0.0303030303030303,
+      "years_fit": 1.0
+    },
+    "jd-011": {
+      "semantic": 0.3259183487130536,
+      "coverage": 0.0,
+      "years_fit": 0.0
+    },
+    "jd-012": {
+      "semantic": 0.29498326062686797,
+      "coverage": 0.05092592592592592,
+      "years_fit": 1.0
+    },
+    "jd-013": {
+      "semantic": 0.2924658752807224,
+      "coverage": 0.0,
+      "years_fit": 0.0
+    },
+    "jd-014": {
+      "semantic": 0.2974594179340588,
+      "coverage": 0.03837535014005602,
+      "years_fit": 0.18
+    },
+    "jd-015": {
+      "semantic": 0.3290614594445853,
+      "coverage": 0.0,
+      "years_fit": 0.0
+    },
+    "jd-016": {
+      "semantic": 0.2729283904035886,
+      "coverage": 0.0664983164983165,
+      "years_fit": 0.6
+    },
+    "jd-017": {
+      "semantic": 0.32120197726769395,
+      "coverage": 0.0,
+      "years_fit": 0.0
+    },
+    "jd-018": {
+      "semantic": 0.37724176418279937,
+      "coverage": 0.17233560090702948,
+      "years_fit": 1.0
+    },
+    "jd-019": {
+      "semantic": 0.3515661288115937,
+      "coverage": 0.0,
+      "years_fit": 0.0
+    },
+    "jd-020": {
+      "semantic": 0.31407317911623084,
+      "coverage": 0.12280701754385963,
+      "years_fit": 1.0
+    },
+    "jd-021": {
+      "semantic": 0.3473940656102937,
+      "coverage": 0.0,
+      "years_fit": 0.0
+    },
+    "jd-022": {
+      "semantic": 0.35125159464215716,
+      "coverage": 0.06111111111111111,
+      "years_fit": 1.0
+    },
+    "jd-023": {
+      "semantic": 0.3467013645116414,
+      "coverage": 0.0,
+      "years_fit": 0.0
+    },
+    "jd-024": {
+      "semantic": 0.4542205054955235,
+      "coverage": 0.1601851851851852,
+      "years_fit": 1.0
+    },
+    "jd-025": {
+      "semantic": 0.3898407312338812,
+      "coverage": 0.0,
+      "years_fit": 0.0
+    },
+    "jd-026": {
+      "semantic": 0.3343697026721202,
+      "coverage": 0.05606060606060606,
+      "years_fit": 1.0
+    },
+    "jd-027": {
+      "semantic": 0.35908619680647114,
+      "coverage": 0.0,
+      "years_fit": 1.0
+    },
+    "jd-028": {
+      "semantic": 0.3278483535078438,
+      "coverage": 0.0,
+      "years_fit": 0.6166666666666667
+    },
+    "jd-029": {
+      "semantic": 0.3716209036382762,
+      "coverage": 0.0,
+      "years_fit": 0.0
+    },
+    "jd-030": {
+      "semantic": 0.33602026765022364,
+      "coverage": 0.0496031746031746,
+      "years_fit": 0.925
+    },
+    "jd-031": {
+      "semantic": 0.3279055877823696,
+      "coverage": 0.0,
+      "years_fit": 0.0
+    },
+    "jd-032": {
+      "semantic": 0.3481902395767613,
+      "coverage": 0.0,
+      "years_fit": 1.0
+    },
+    "jd-033": {
+      "semantic": 0.34735713074029967,
+      "coverage": 0.0,
+      "years_fit": 0.0
+    },
+    "jd-034": {
+      "semantic": 0.3140735531454546,
+      "coverage": 0.08546365914786967,
+      "years_fit": 1.0
+    },
+    "jd-035": {
+      "semantic": 0.2991257784888148,
+      "coverage": 0.0,
+      "years_fit": 0.0
+    },
+    "jd-036": {
+      "semantic": 0.35835282774422106,
+      "coverage": 0.07598039215686275,
+      "years_fit": 0.15714285714285717
+    },
+    "jd-037": {
+      "semantic": 0.33035479178504334,
+      "coverage": 0.0,
+      "years_fit": 0.0
+    },
+    "jd-038": {
+      "semantic": 0.3033995643640176,
+      "coverage": 0.09206349206349206,
+      "years_fit": 1.0
+    },
+    "jd-039": {
+      "semantic": 0.2488929879714231,
+      "coverage": 0.0,
+      "years_fit": 0.0
+    },
+    "jd-040": {
+      "semantic": 0.3841362993126032,
+      "coverage": 0.11878306878306878,
+      "years_fit": 1.0
+    },
+    "jd-041": {
+      "semantic": 0.32744965862868153,
+      "coverage": 0.0,
+      "years_fit": 0.0
+    },
+    "jd-042": {
+      "semantic": 0.37186375887770406,
+      "coverage": 0.09166666666666667,
+      "years_fit": 1.0
+    },
+    "jd-043": {
+      "semantic": 0.3535743649746921,
+      "coverage": 0.0,
+      "years_fit": 0.0
+    },
+    "jd-044": {
+      "semantic": 0.3229392112656073,
+      "coverage": 0.1552083333333333,
+      "years_fit": 0.3
+    },
+    "jd-045": {
+      "semantic": 0.38564689846726147,
+      "coverage": 0.0,
+      "years_fit": 0.0
+    },
+    "jd-046": {
+      "semantic": 0.34006436206776686,
+      "coverage": 0.12514880952380952,
+      "years_fit": 1.0
+    },
+    "jd-047": {
+      "semantic": 0.33070353767834604,
+      "coverage": 0.0,
+      "years_fit": 0.0
+    },
+    "jd-048": {
+      "semantic": 0.3556918836794458,
+      "coverage": 0.0078125,
+      "years_fit": 1.0
+    },
+    "jd-049": {
+      "semantic": 0.3452926339184651,
+      "coverage": 0.0,
+      "years_fit": 0.0
+    },
+    "jd-050": {
+      "semantic": 0.3633697062082913,
+      "coverage": 0.071875,
+      "years_fit": 0.6714285714285715
+    },
+    "jd-051": {
+      "semantic": 0.26407500997289907,
+      "coverage": 0.0,
+      "years_fit": 0.0
+    },
+    "jd-052": {
+      "semantic": 0.35921703785202874,
+      "coverage": 0.09456975772765246,
+      "years_fit": 0.5125
+    },
+    "jd-053": {
+      "semantic": 0.33498589150489316,
+      "coverage": 0.0,
+      "years_fit": 1.0
+    },
+    "jd-054": {
+      "semantic": 0.3647670789638109,
+      "coverage": 0.07592592592592594,
+      "years_fit": 0.825
+    },
+    "jd-055": {
+      "semantic": 0.3498279702763597,
+      "coverage": 0.0,
+      "years_fit": 0.0
+    },
+    "jd-056": {
+      "semantic": 0.3489806029046404,
+      "coverage": 0.11050420168067225,
+      "years_fit": 0.9333333333333332
+    },
+    "jd-057": {
+      "semantic": 0.34444793041736355,
+      "coverage": 0.0,
+      "years_fit": 0.0
+    },
+    "jd-058": {
+      "semantic": 0.3498138918727637,
+      "coverage": 0.03469387755102041,
+      "years_fit": 1.0
+    },
+    "jd-059": {
+      "semantic": 0.33951261231773777,
+      "coverage": 0.0,
+      "years_fit": 0.0
+    },
+    "jd-060": {
+      "semantic": 0.3759769623906447,
+      "coverage": 0.14955357142857142,
+      "years_fit": 0.7999999999999999
+    },
+    "jd-061": {
+      "semantic": 0.30371111394867056,
+      "coverage": 0.0,
+      "years_fit": 0.0
+    },
+    "jd-062": {
+      "semantic": 0.29227080115427573,
+      "coverage": 0.0,
+      "years_fit": 1.0
+    },
+    "jd-063": {
+      "semantic": 0.30643945793653354,
+      "coverage": 0.0,
+      "years_fit": 0.0
+    },
+    "jd-064": {
+      "semantic": 0.3542964938614103,
+      "coverage": 0.041353383458646614,
+      "years_fit": 1.0
+    },
+    "jd-065": {
+      "semantic": 0.3272503730449967,
+      "coverage": 0.0,
+      "years_fit": 0.0
+    },
+    "jd-066": {
+      "semantic": 0.3440072890811079,
+      "coverage": 0.07254901960784314,
+      "years_fit": 0.45
+    },
+    "jd-067": {
+      "semantic": 0.3441960148047655,
+      "coverage": 0.0,
+      "years_fit": 0.0
+    },
+    "jd-068": {
+      "semantic": 0.3279603517068357,
+      "coverage": 0.015625,
+      "years_fit": 1.0
+    },
+    "jd-069": {
+      "semantic": 0.34170833332785244,
+      "coverage": 0.0,
+      "years_fit": 0.0
+    }
+  }
+}

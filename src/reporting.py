@@ -11,6 +11,8 @@ def build_report(
     suggestions: Optional[List[Dict[str, str]]] = None,
     metadata: Optional[Dict[str, Any]] = None,
     top_n: int = 20,
+    coverage: Optional[Dict[str, Any]] = None,
+    experience: Optional[Dict[str, Any]] = None,
 ) -> Dict[str, Any]:
     report: Dict[str, Any] = {
         "overall_match_score": overall_100,
@@ -21,6 +23,10 @@ def build_report(
         ],
         "missing_skills": missing_skills,
     }
+    if coverage is not None:
+        report["requirement_coverage"] = coverage
+    if experience is not None:
+        report["experience"] = experience
 
     if suggestions:
         report["suggestions"] = [

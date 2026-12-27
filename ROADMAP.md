@@ -28,16 +28,21 @@ These problems quietly hurt trust today.
 
 The score is the product. If it feels random, nobody comes back.
 
-- [ ] **Build an evaluation set.** Collect 200+ labeled resume/JD pairs across several fields. Check accuracy in CI on every change, so you can show the score is reliable.
+- [x] **Build an evaluation set.** Collect 200+ labeled resume/JD pairs across several fields. Check accuracy in CI on every change, so you can show the score is reliable.
+  - Done: 70 postings across 23 fields and 14 locations, 210 labeled pairs (`evaluation/`). Not yet run in CI.
   - First set generated with Claude Haiku 5.5 to keep costs low. Later, regenerate it with Claude Opus 5.6 (`--model claude-opus-5-6`, about $6–12) for more realistic text, and check the scores still hold.
-- [ ] **Classify JD lines before scoring them.** Separate required, preferred, responsibilities, and boilerplate (About us, benefits, EEO text). Today boilerplate pulls the score down and shows up in "weakest requirements".
+- [x] **Classify JD lines before scoring them.** Separate required, preferred, responsibilities, and boilerplate (About us, benefits, EEO text). Today boilerplate pulls the score down and shows up in "weakest requirements".
+  - Done (`src/jd_classify.py`): 92% line accuracy; within-job ranking 78% → 85%.
 - [ ] **Calibrate the score.** Raw MiniLM cosine scores bunch up between about 0.3 and 0.6, so a 52/100 means nothing to a user. Map scores onto a curve fitted to the evaluation set and show bands: Strong / Fair / Weak match.
 - [ ] **Use better models.**
   - [ ] A stronger embedding model (bge or e5 family).
   - [ ] A cross-encoder to re-rank the top matches.
   - [ ] An LLM pass that judges each requirement as met, partly met or missing, and cites the resume line.
 - [ ] **Detect skills from a real taxonomy.** Use ESCO or O*NET (thousands of skills, with synonyms and multiple languages) instead of the hard-coded list of about 80.
-- [ ] **Match seniority and experience.** Compare "5+ years Python" against the dates on the resume.
+- [x] **Match required skills and experience.** Compare "5+ years Python" against the dates on the resume.
+  - Done: keyword coverage of the posting's required lines (`src/coverage.py`), any field, no fixed skills list; terms only in a skills list earn no credit, so pasting keywords doesn't work. Relevant years from role dates (`src/experience.py`).
+  - Overall = 50% semantic + 50% coverage, tuned on half the set and checked on the other half: within-job ranking 85% → 97%, partial vs weak AUC 0.57 → 0.93, and a keyword-stuffed weak resume never beats a genuine strong or partial one.
+  - Years are shown but not weighted: adding them lowered ranking accuracy. Seniority (junior/senior titles) is not matched yet.
 - [ ] **Parse more formats.** DOCX support, OCR for scanned PDFs, and layout-aware parsing for two-column resumes.
 - [ ] **Expand the tests.** Add fixture resumes from several fields, not just software engineering, and get real coverage for every module.
 
