@@ -42,12 +42,22 @@ def weighted_overall(
         return float(np.mean([section_scores[k] for k in present]))
     return sum(section_scores[k] * (present[k] / wsum) for k in present)
 
-def compute_section_score(jd_emb: np.ndarray, resume_emb: np.ndarray) -> float:
+def compute_section_score(
+    jd_emb: np.ndarray,
+    resume_emb: np.ndarray,
+    jd_weights: Optional[np.ndarray] = None,
+) -> float:
+    """For each JD chunk, take its best-matching resume chunk, then average.
+
+    jd_weights, one per JD chunk, makes the average weighted (required lines
+    can count more than nice-to-haves).
+    """
     sim = _score_matrix(jd_emb, resume_emb)
-    # For each JD chunk, take best matching resume chunk, then average
     if sim.size == 0:
         return 0.0
     best = sim.max(axis=1)
+    if jd_weights is not None and float(np.sum(jd_weights)) > 0:
+        return float(np.average(best, weights=jd_weights))
     return float(best.mean())
 
 def match_jd_to_resume(jd_chunks: List[str], jd_emb: np.ndarray,

@@ -21,11 +21,10 @@ from src.skills import (
 from src.suggestions import generate_suggestions, generate_ai_suggestions
 from src.reporting import build_report
 from src.parsing import extract_text_from_pdf, read_text_input
-from src.chunking import split_into_sections, bulletize, chunk_job_description
 from src.embeddings import Embedder
-from src.scoring import compute_section_score, weighted_overall, match_jd_to_resume
+from src.pipeline import SCORED_SECTIONS, score_match
 
-SECTION_LABELS = {"skills": "Skills", "experience": "Experience", "projects": "Projects"}
+SECTION_LABELS = SCORED_SECTIONS
 
 st.set_page_config(page_title="Resume–JD Analyzer", layout="wide")
 
@@ -102,36 +101,13 @@ if analyze:
             )
             st.stop()
 
-        # ── Chunking ──────────────────────────────────────────────────────────
-        sections = split_into_sections(resume_raw)
-        jd_chunks = chunk_job_description(jd_raw)
-
-        full_chunks = bulletize(sections.get("full", resume_raw))
-
-        # Score only the sections the resume actually has. A missing section is
-        # left out of the overall score rather than scored with the whole resume.
-        # With no recognizable headers at all, the resume is scored as one block.
-        section_chunks = {}
-        for name in SECTION_LABELS:
-            text = sections.get(name, "")
-            chunks = bulletize(text) if text else []
-            if chunks:
-                section_chunks[name] = chunks
-        if not section_chunks:
-            section_chunks = {"resume": full_chunks}
-
-        # ── Embeddings (model is cached via lru_cache) ────────────────────────
+        # ── Scoring (embedding model is cached via lru_cache) ─────────────────
         with st.spinner("Loading embedding model and computing scores…"):
             embedder = Embedder(model_name)
-            jd_emb = embedder.embed(jd_chunks)
-            section_scores = {
-                name: compute_section_score(jd_emb, embedder.embed(chunks))
-                for name, chunks in section_chunks.items()
-            }
-
-        # ── Scores ────────────────────────────────────────────────────────────
-        overall = weighted_overall(section_scores, weights=custom_weights)
-        overall_100 = round(overall * 100, 1)
+            analysis = score_match(resume_raw, jd_raw, embedder, weights=custom_weights)
+        section_scores = analysis.section_scores
+        overall_100 = analysis.overall_100
+        jd_to_best = analysis.jd_to_best
 
         st.markdown("## Results")
         top = st.columns(4)
@@ -155,9 +131,6 @@ if analyze:
             )
 
         # ── Weakest JD requirements ───────────────────────────────────────────
-        resume_emb_for_match = embedder.embed(full_chunks)
-        jd_to_best = match_jd_to_resume(jd_chunks, jd_emb, full_chunks, resume_emb_for_match)
-
         st.markdown("### Weakest-covered JD requirements (fix these first)")
         for jd_req, best_bullet, score in jd_to_best[:8]:
             label = f"Score {score*100:.1f}/100 — {jd_req[:90]}{'...' if len(jd_req) > 90 else ''}"
@@ -313,9 +286,9 @@ if analyze:
         if show_debug:
             st.code(report_json, language="json")
             st.markdown("## Debug")
-            st.write("Detected sections:", list(sections.keys()))
-            st.write("JD chunks (first 10):", jd_chunks[:10])
-            st.write("Resume chunks (first 10):", full_chunks[:10])
+            st.write("Detected sections:", list(analysis.resume_sections.keys()))
+            st.write("JD chunks (first 10):", analysis.jd_chunks[:10])
+            st.write("Resume chunks (first 10):", analysis.full_chunks[:10])
 
     except Exception as e:
         st.error(f"An unexpected error occurred: {e}")
