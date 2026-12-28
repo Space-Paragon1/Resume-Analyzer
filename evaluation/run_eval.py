@@ -15,6 +15,7 @@ import argparse
 import json
 import sys
 import time
+from datetime import date
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -26,6 +27,15 @@ from src.pipeline import score_match  # noqa: E402
 
 DEFAULT_DATA = ROOT / "evaluation" / "data" / "pairs.jsonl"
 RESULTS_DIR = ROOT / "evaluation" / "results"
+
+# The date the resumes' "Present" refers to. The first Haiku set was written as
+# if it were early 2024 (its year labels fit that date best), and records from
+# later runs carry their own "as_of".
+DEFAULT_AS_OF = "2024-01-01"
+
+
+def job_date(job: dict) -> date:
+    return date.fromisoformat(job.get("as_of", DEFAULT_AS_OF))
 
 
 def load_jobs(path: Path, limit: int | None = None) -> list[dict]:
@@ -39,12 +49,20 @@ def score_all(jobs: list[dict], embedder, classify_jd: bool = True) -> list[dict
     rows = []
     for job in jobs:
         for resume in job["resumes"]:
-            analysis = score_match(resume["text"], job["jd_text"], embedder, classify_jd=classify_jd)
+            analysis = score_match(
+                resume["text"], job["jd_text"], embedder, classify_jd=classify_jd, today=job_date(job)
+            )
             rows.append({
                 "job_id": job["id"],
                 "field": job["field"],
                 "tier": resume["tier"],
                 "score": analysis.overall,
+                "semantic": analysis.semantic,
+                "coverage": analysis.coverage.score,
+                "years_fit": analysis.years_fit,
+                "years_required": analysis.years_required,
+                "years_found": analysis.years_found,
+                "years_true": resume["years_experience"],
                 "section_scores": analysis.section_scores,
             })
     return rows

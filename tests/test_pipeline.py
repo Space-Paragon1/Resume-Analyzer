@@ -70,3 +70,22 @@ def test_jd_boilerplate_is_not_scored():
 
     old = score_match("Python developer", jd, BagOfWordsEmbedder(), classify_jd=False)
     assert any("salary" in c for c in old.jd_chunks)
+
+
+def test_score_match_reports_coverage_and_years():
+    from datetime import date
+
+    from src.pipeline import score_match
+
+    jd = """Requirements
+- 3+ years of Python and PostgreSQL experience
+- Docker and AWS in production"""
+    resume = """EXPERIENCE
+Backend Engineer, Acme | Jan 2020 - Dec 2023
+- Built Python services on PostgreSQL, shipped with Docker to AWS in production"""
+    a = score_match(resume, jd, BagOfWordsEmbedder(), today=date(2024, 1, 1))
+    assert a.years_required == 3
+    assert a.years_found == 4.0
+    assert a.years_fit == 1.0
+    assert a.coverage.score > 0.8
+    assert 0.0 <= a.overall <= 1.0

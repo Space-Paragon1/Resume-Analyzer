@@ -208,7 +208,8 @@ def build_prompt(index: int) -> tuple[str, list[str]]:
     formats = [RESUME_FORMATS[(index * 3 + k) % len(RESUME_FORMATS)] for k in range(3)]
     employer = EMPLOYER_TYPES[index % len(EMPLOYER_TYPES)]
     location = LOCATIONS[(index * 5) % len(LOCATIONS)]
-    prompt = f"""You are building a test set for a tool that scores how well a resume matches a job description.
+    today = datetime.now(timezone.utc).date().isoformat()
+    prompt = f"""Today is {today}. You are building a test set for a tool that scores how well a resume matches a job description.
 Write one realistic job posting and three resumes for it. All people, companies, emails and phone
 numbers must be fictional (use example.com emails and obviously fake phone numbers).
 
@@ -238,8 +239,8 @@ The three resumes, one per tier, each 300-500 words, in this order:
    who would not be shortlisted. Layout: {formats[2]}
 
 Make the tiers differ in substance, not in wording: candidates describe their own work in their own
-words, so do not copy phrases from the posting, even in the strong resume. Include dates for roles.
-years_experience is the candidate's total relevant experience in years."""
+words, so do not copy phrases from the posting, even in the strong resume. Include dates for roles; "Present" means today.
+years_experience is the candidate's total relevant experience in years as of today."""
     return prompt, formats
 
 
@@ -314,6 +315,7 @@ def generate_one(client, index: int, model: str, effort: str = DEFAULT_EFFORT, m
                 for r in sorted(data["resumes"], key=lambda r: TIERS.index(r["tier"]))
             ],
             "model": response.model,
+            "as_of": datetime.now(timezone.utc).date().isoformat(),
             "generated_at": datetime.now(timezone.utc).isoformat(),
         }
         return record, usage

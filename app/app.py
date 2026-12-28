@@ -130,6 +130,57 @@ if analyze:
                 f"{'it is' if len(missing_sections) == 1 else 'they are'} left out of the overall score."
             )
 
+        # ── Requirement coverage and experience ───────────────────────────────
+        cov = analysis.coverage
+        second = st.columns(3)
+        second[0].metric(
+            "Requirement coverage",
+            f"{cov.score*100:.0f}%",
+            help="Share of the key terms in the posting's required and preferred lines that your "
+            "experience shows. Terms that only appear in a skills list don't count.",
+        )
+        second[1].metric(
+            "Semantic match",
+            f"{analysis.semantic*100:.1f}/100",
+            help="How closely your sections' wording matches the posting's requirements in meaning.",
+        )
+        if analysis.years_required:
+            short = analysis.years_found < analysis.years_required
+            second[2].metric(
+                "Relevant experience",
+                f"{analysis.years_found:g} yrs",
+                delta=f"posting asks {analysis.years_required}+",
+                delta_color="inverse" if short else "off",
+                help="Years in roles that use the posting's key terms, from the dates on your resume. "
+                f"All roles together: {analysis.years_total:g} years.",
+            )
+        else:
+            second[2].metric("Relevant experience", f"{analysis.years_found:g} yrs",
+                             help="The posting doesn't ask for a number of years.")
+        st.caption(
+            "Overall Match = half semantic match, half requirement coverage. "
+            "These weights were chosen and tested on a labeled set of 210 resume/posting pairs."
+        )
+
+        missing_req = cov.missing_terms(("required",))
+        listed_only = []
+        for ln in cov.lines:
+            for t in ln.listed:
+                if t not in listed_only:
+                    listed_only.append(t)
+        if missing_req or listed_only:
+            with st.expander("Key terms from the posting", expanded=True):
+                if missing_req:
+                    st.write("**Missing from your resume (required):** " + ", ".join(missing_req[:30]))
+                if listed_only:
+                    st.write(
+                        "**Listed, but not shown in your experience:** " + ", ".join(listed_only[:30])
+                    )
+                    st.caption(
+                        "Add a bullet that shows you using these, e.g. what you did with it and the result. "
+                        "Recruiters and the score both look for skills in context, not just in a list."
+                    )
+
         # ── Weakest JD requirements ───────────────────────────────────────────
         st.markdown("### Weakest-covered JD requirements (fix these first)")
         for jd_req, best_bullet, score in jd_to_best[:8]:
@@ -267,8 +318,19 @@ if analyze:
             jd_to_best,
             grouped,
             suggestions=suggestions,
+            coverage={
+                "score_0_1": round(cov.score, 4),
+                "missing_required_terms": missing_req,
+                "listed_not_shown_terms": listed_only,
+            },
+            experience={
+                "relevant_years": analysis.years_found,
+                "total_years": analysis.years_total,
+                "years_required": analysis.years_required,
+            },
             metadata={
                 "embedding_model": model_name,
+                "semantic_score_0_1": round(analysis.semantic, 4),
                 "section_weights": custom_weights,
                 "sections_scored": list(section_scores),
                 "ai_suggestions_used": any(s.get("source") == "ai" for s in suggestions),
